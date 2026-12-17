@@ -1,0 +1,7 @@
+Population,Regime,Observations,Stocks,Forecast_Dates,Population_Share_Pct,Minimum_Support_Passed,Limited_Support_Warning
+Primary_Full_Corrected_Test,Low,5059,20,490,51.5173116089613,True,False
+Primary_Full_Corrected_Test,Medium,3216,20,488,32.74949083503055,True,False
+Primary_Full_Corrected_Test,High,1545,19,387,15.733197556008147,True,False
+Correction_Unexposed_Sensitivity,Low,4918,20,490,53.277001408298126,True,False
+Correction_Unexposed_Sensitivity,Medium,2950,20,457,31.957534394973457,True,False
+Correction_Unexposed_Sensitivity,High,1363,19,357,14.765464196728415,True,False

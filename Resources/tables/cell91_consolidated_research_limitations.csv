@@ -1,0 +1,17 @@
+Limitation_ID,Category,Description
+L1,Dataset,Restricted to the original 20 NSE stocks.
+L2,Forecast horizon,Next-day log-return forecasting only.
+L3,Predictive performance,Limited and inconsistent improvement over simple forecasting benchmarks.
+L4,Forecast dispersion,Low dispersion is not inherently inconsistent with conditional-mean forecasting.
+L5,Statistical inference,"Selected contrasts are robust, but several effects remain seed-dependent or statistically inconclusive."
+L6,Regime classification,Volatility regimes depend on the selected rolling-volatility definition and training thresholds.
+L7,Data correction,Correction-exposure sensitivity remains relevant to interpretation of experimental results.
+L8,Attribution sampling,Balanced stock-stratified regime sampling does not represent natural test-set regime prevalence.
+L9,Numerical completeness,135 primary attribution records required review; 29 retained concerns at 128 integration steps.
+L10,Reference sensitivity,Individual feature attribution depends on the selected reference sequence.
+L11,Seed sensitivity,Feature rankings and signed attributions vary across model training seeds.
+L12,Randomization,Frequent numerical completeness flags prevent conclusive full-model randomization validation.
+L13,Perturbation,Grouped input replacement may generate inputs outside the natural financial-data distribution.
+L14,Numerical backend,Differentiable attention introduces small differences from frozen statistical predictions.
+L15,Causal interpretation,Attribution describes model behaviour and does not establish economic causality.
+L16,External novelty,Experimental evidence alone cannot establish novelty relative to published literature.

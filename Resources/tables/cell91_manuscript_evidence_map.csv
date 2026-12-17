@@ -1,0 +1,11 @@
+Manuscript_Component,Notebook_Reference,Available_Evidence
+Data and preprocessing,Stages I-III; Cells 40-42,"Dataset integrity, chronology, corrected features, training-only scaling and sequence construction"
+Architecture and training,Cells 43-71,Four controlled configurations and five matched seeds
+Evaluation methodology,Cells 73-79,"Calibration, benchmarks, frozen parameters, regime thresholds and statistical protocol"
+Forecast performance,Cells 80-82,"Pooled performance, dispersion, calibration and correction sensitivity"
+Regime-dependent behaviour,Cell 83,Regime-specific performance and architectural effects
+Statistical assessment,Cells 84-86,"Block-bootstrap, Holm adjustment, joint calibration and HAC sensitivity"
+Explainability methodology,Cells 87-88A,"Frozen models, training references and IG verification"
+Explainability results,Cells 88B-88D,"Feature attribution, magnitude and temporal concentration"
+Explainability robustness,Cells 89A-89C,"Reference, integration, seed, randomization and perturbation sensitivity"
+Manuscript illustrations,Cell 90,Six consolidated explainability tables and Figures R8-R11

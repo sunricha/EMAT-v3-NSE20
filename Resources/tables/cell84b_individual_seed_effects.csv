@@ -1,0 +1,681 @@
+Population,Contrast_Row,Contrast_ID,Model,Reference,Purpose,Metric,Estimand,Family,Priority,Regime_A,Regime_B,Seed,Seed_Effect
+Primary_Full_Corrected_Test,0,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,MSE,Model minus reference,F1_Pooled_Loss,Primary,,,42,1.9828381110967817e-07
+Primary_Full_Corrected_Test,0,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,MSE,Model minus reference,F1_Pooled_Loss,Primary,,,123,-1.9917410694071354e-08
+Primary_Full_Corrected_Test,0,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,MSE,Model minus reference,F1_Pooled_Loss,Primary,,,2026,-6.094793514668795e-07
+Primary_Full_Corrected_Test,0,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,MSE,Model minus reference,F1_Pooled_Loss,Primary,,,31415,-4.258814647407948e-08
+Primary_Full_Corrected_Test,0,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,MSE,Model minus reference,F1_Pooled_Loss,Primary,,,27182,-2.3186349528176602e-07
+Primary_Full_Corrected_Test,1,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,MAE,Model minus reference,F1_Pooled_Loss,Primary,,,42,1.141689781745947e-05
+Primary_Full_Corrected_Test,1,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,MAE,Model minus reference,F1_Pooled_Loss,Primary,,,123,-1.450395422912705e-05
+Primary_Full_Corrected_Test,1,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,MAE,Model minus reference,F1_Pooled_Loss,Primary,,,2026,-2.2304571559508823e-05
+Primary_Full_Corrected_Test,1,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,MAE,Model minus reference,F1_Pooled_Loss,Primary,,,31415,-3.192378595978304e-06
+Primary_Full_Corrected_Test,1,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,MAE,Model minus reference,F1_Pooled_Loss,Primary,,,27182,-1.3486740352399232e-05
+Primary_Full_Corrected_Test,2,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,Forecast_SD,Model minus reference,F2_Architectural_Diagnostics,Primary,,,42,6.947033388149321e-05
+Primary_Full_Corrected_Test,2,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,Forecast_SD,Model minus reference,F2_Architectural_Diagnostics,Primary,,,123,0.00017010605651887465
+Primary_Full_Corrected_Test,2,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,Forecast_SD,Model minus reference,F2_Architectural_Diagnostics,Primary,,,2026,-0.00027244701721572563
+Primary_Full_Corrected_Test,2,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,Forecast_SD,Model minus reference,F2_Architectural_Diagnostics,Primary,,,31415,4.797284019335142e-06
+Primary_Full_Corrected_Test,2,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,Forecast_SD,Model minus reference,F2_Architectural_Diagnostics,Primary,,,27182,0.00022911266093217418
+Primary_Full_Corrected_Test,3,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,RES,Model minus reference,F2_Architectural_Diagnostics,Primary,,,42,3.218430748438517e-08
+Primary_Full_Corrected_Test,3,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,RES,Model minus reference,F2_Architectural_Diagnostics,Primary,,,123,-3.3019020011874944e-08
+Primary_Full_Corrected_Test,3,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,RES,Model minus reference,F2_Architectural_Diagnostics,Primary,,,2026,1.3318033769717745e-07
+Primary_Full_Corrected_Test,3,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,RES,Model minus reference,F2_Architectural_Diagnostics,Primary,,,31415,-4.326571175288901e-09
+Primary_Full_Corrected_Test,3,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,RES,Model minus reference,F2_Architectural_Diagnostics,Primary,,,27182,8.560703571781217e-08
+Primary_Full_Corrected_Test,4,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,MCB,Model minus reference,F2_Architectural_Diagnostics,Primary,,,42,2.3046811859407304e-07
+Primary_Full_Corrected_Test,4,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,MCB,Model minus reference,F2_Architectural_Diagnostics,Primary,,,123,-5.2936430705876696e-08
+Primary_Full_Corrected_Test,4,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,MCB,Model minus reference,F2_Architectural_Diagnostics,Primary,,,2026,-4.7629901376970404e-07
+Primary_Full_Corrected_Test,4,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,MCB,Model minus reference,F2_Architectural_Diagnostics,Primary,,,31415,-4.6914717649284555e-08
+Primary_Full_Corrected_Test,4,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,MCB,Model minus reference,F2_Architectural_Diagnostics,Primary,,,27182,-1.4625645956379154e-07
+Primary_Full_Corrected_Test,5,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,Mean_Bias_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,42,2.2747052809317076e-07
+Primary_Full_Corrected_Test,5,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,Mean_Bias_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,123,-2.0569714874978234e-07
+Primary_Full_Corrected_Test,5,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,Mean_Bias_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,2026,-1.9419186981063295e-07
+Primary_Full_Corrected_Test,5,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,Mean_Bias_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,31415,-4.2487487992404734e-08
+Primary_Full_Corrected_Test,5,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,Mean_Bias_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,27182,-1.3866272773991927e-07
+Primary_Full_Corrected_Test,6,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,Scaling_Miscalibration_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,42,2.9975905009022646e-09
+Primary_Full_Corrected_Test,6,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,Scaling_Miscalibration_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,123,1.5276071804390565e-07
+Primary_Full_Corrected_Test,6,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,Scaling_Miscalibration_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,2026,-2.8210714395907104e-07
+Primary_Full_Corrected_Test,6,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,Scaling_Miscalibration_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,31415,-4.427229656879816e-09
+Primary_Full_Corrected_Test,6,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,Scaling_Miscalibration_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,27182,-7.593731823872278e-09
+Primary_Full_Corrected_Test,7,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,MSE,Model minus reference,F1_Pooled_Loss,Primary,,,42,-1.1387743540204956e-07
+Primary_Full_Corrected_Test,7,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,MSE,Model minus reference,F1_Pooled_Loss,Primary,,,123,-1.0008262782906048e-07
+Primary_Full_Corrected_Test,7,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,MSE,Model minus reference,F1_Pooled_Loss,Primary,,,2026,-2.1416085569734146e-07
+Primary_Full_Corrected_Test,7,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,MSE,Model minus reference,F1_Pooled_Loss,Primary,,,31415,-4.7947498076994586e-08
+Primary_Full_Corrected_Test,7,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,MSE,Model minus reference,F1_Pooled_Loss,Primary,,,27182,1.2558975251000045e-07
+Primary_Full_Corrected_Test,8,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,MAE,Model minus reference,F1_Pooled_Loss,Primary,,,42,-1.8694910207785534e-05
+Primary_Full_Corrected_Test,8,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,MAE,Model minus reference,F1_Pooled_Loss,Primary,,,123,-1.6818038799378682e-05
+Primary_Full_Corrected_Test,8,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,MAE,Model minus reference,F1_Pooled_Loss,Primary,,,2026,-8.572760843253077e-06
+Primary_Full_Corrected_Test,8,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,MAE,Model minus reference,F1_Pooled_Loss,Primary,,,31415,-5.377888828528993e-06
+Primary_Full_Corrected_Test,8,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,MAE,Model minus reference,F1_Pooled_Loss,Primary,,,27182,8.181878756131564e-06
+Primary_Full_Corrected_Test,9,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,Forecast_SD,Model minus reference,F2_Architectural_Diagnostics,Primary,,,42,-0.0008062993867376262
+Primary_Full_Corrected_Test,9,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,Forecast_SD,Model minus reference,F2_Architectural_Diagnostics,Primary,,,123,-0.00010832963302603865
+Primary_Full_Corrected_Test,9,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,Forecast_SD,Model minus reference,F2_Architectural_Diagnostics,Primary,,,2026,0.0002114678319837647
+Primary_Full_Corrected_Test,9,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,Forecast_SD,Model minus reference,F2_Architectural_Diagnostics,Primary,,,31415,-0.00036732812129541896
+Primary_Full_Corrected_Test,9,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,Forecast_SD,Model minus reference,F2_Architectural_Diagnostics,Primary,,,27182,0.00022880694904505122
+Primary_Full_Corrected_Test,10,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,RES,Model minus reference,F2_Architectural_Diagnostics,Primary,,,42,-5.737382118669942e-08
+Primary_Full_Corrected_Test,10,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,RES,Model minus reference,F2_Architectural_Diagnostics,Primary,,,123,2.596592169434901e-08
+Primary_Full_Corrected_Test,10,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,RES,Model minus reference,F2_Architectural_Diagnostics,Primary,,,2026,1.348769641788918e-07
+Primary_Full_Corrected_Test,10,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,RES,Model minus reference,F2_Architectural_Diagnostics,Primary,,,31415,-4.6049395549010064e-08
+Primary_Full_Corrected_Test,10,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,RES,Model minus reference,F2_Architectural_Diagnostics,Primary,,,27182,-1.422510233348958e-07
+Primary_Full_Corrected_Test,11,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,MCB,Model minus reference,F2_Architectural_Diagnostics,Primary,,,42,-1.7125125658870045e-07
+Primary_Full_Corrected_Test,11,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,MCB,Model minus reference,F2_Architectural_Diagnostics,Primary,,,123,-7.411670613469856e-08
+Primary_Full_Corrected_Test,11,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,MCB,Model minus reference,F2_Architectural_Diagnostics,Primary,,,2026,-7.928389151842221e-08
+Primary_Full_Corrected_Test,11,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,MCB,Model minus reference,F2_Architectural_Diagnostics,Primary,,,31415,-9.399689362581502e-08
+Primary_Full_Corrected_Test,11,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,MCB,Model minus reference,F2_Architectural_Diagnostics,Primary,,,27182,-1.6661270824747027e-08
+Primary_Full_Corrected_Test,12,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,Mean_Bias_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,42,1.9110432930078613e-07
+Primary_Full_Corrected_Test,12,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,Mean_Bias_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,123,-8.645880516962383e-08
+Primary_Full_Corrected_Test,12,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,Mean_Bias_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,2026,-9.697012275213689e-08
+Primary_Full_Corrected_Test,12,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,Mean_Bias_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,31415,-7.391365389374999e-08
+Primary_Full_Corrected_Test,12,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,Mean_Bias_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,27182,1.5333795467716582e-07
+Primary_Full_Corrected_Test,13,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,Scaling_Miscalibration_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,42,-3.6235558588948655e-07
+Primary_Full_Corrected_Test,13,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,Scaling_Miscalibration_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,123,1.2342099034925267e-08
+Primary_Full_Corrected_Test,13,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,Scaling_Miscalibration_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,2026,1.768623123371469e-08
+Primary_Full_Corrected_Test,13,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,Scaling_Miscalibration_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,31415,-2.0083239732065022e-08
+Primary_Full_Corrected_Test,13,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,Scaling_Miscalibration_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,27182,-1.6999922550191285e-07
+Primary_Full_Corrected_Test,14,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,MSE,Model minus reference,F1_Pooled_Loss,Primary,,,42,-3.1237711490829075e-07
+Primary_Full_Corrected_Test,14,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,MSE,Model minus reference,F1_Pooled_Loss,Primary,,,123,-6.631516345674006e-07
+Primary_Full_Corrected_Test,14,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,MSE,Model minus reference,F1_Pooled_Loss,Primary,,,2026,-3.1903795440896537e-07
+Primary_Full_Corrected_Test,14,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,MSE,Model minus reference,F1_Pooled_Loss,Primary,,,31415,-6.102875275536962e-08
+Primary_Full_Corrected_Test,14,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,MSE,Model minus reference,F1_Pooled_Loss,Primary,,,27182,-1.523121684304904e-07
+Primary_Full_Corrected_Test,15,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,MAE,Model minus reference,F1_Pooled_Loss,Primary,,,42,-1.4179054392538665e-05
+Primary_Full_Corrected_Test,15,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,MAE,Model minus reference,F1_Pooled_Loss,Primary,,,123,-3.031389197334297e-05
+Primary_Full_Corrected_Test,15,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,MAE,Model minus reference,F1_Pooled_Loss,Primary,,,2026,-1.747166886613763e-06
+Primary_Full_Corrected_Test,15,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,MAE,Model minus reference,F1_Pooled_Loss,Primary,,,31415,-6.476502230502029e-07
+Primary_Full_Corrected_Test,15,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,MAE,Model minus reference,F1_Pooled_Loss,Primary,,,27182,-8.902920431005587e-06
+Primary_Full_Corrected_Test,16,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,Forecast_SD,Model minus reference,F2_Architectural_Diagnostics,Primary,,,42,-0.00010868069737351592
+Primary_Full_Corrected_Test,16,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,Forecast_SD,Model minus reference,F2_Architectural_Diagnostics,Primary,,,123,-0.00032744638165929044
+Primary_Full_Corrected_Test,16,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,Forecast_SD,Model minus reference,F2_Architectural_Diagnostics,Primary,,,2026,-0.0003040576237768832
+Primary_Full_Corrected_Test,16,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,Forecast_SD,Model minus reference,F2_Architectural_Diagnostics,Primary,,,31415,-0.00029284382643396335
+Primary_Full_Corrected_Test,16,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,Forecast_SD,Model minus reference,F2_Architectural_Diagnostics,Primary,,,27182,0.00018216605012028348
+Primary_Full_Corrected_Test,17,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,RES,Model minus reference,F2_Architectural_Diagnostics,Primary,,,42,-1.6636537439675645e-07
+Primary_Full_Corrected_Test,17,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,RES,Model minus reference,F2_Architectural_Diagnostics,Primary,,,123,-1.3796794047012843e-07
+Primary_Full_Corrected_Test,17,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,RES,Model minus reference,F2_Architectural_Diagnostics,Primary,,,2026,1.3195402701912067e-07
+Primary_Full_Corrected_Test,17,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,RES,Model minus reference,F2_Architectural_Diagnostics,Primary,,,31415,5.983872090817232e-09
+Primary_Full_Corrected_Test,17,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,RES,Model minus reference,F2_Architectural_Diagnostics,Primary,,,27182,3.6224802602843544e-08
+Primary_Full_Corrected_Test,18,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,MCB,Model minus reference,F2_Architectural_Diagnostics,Primary,,,42,-4.787424893049091e-07
+Primary_Full_Corrected_Test,18,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,MCB,Model minus reference,F2_Architectural_Diagnostics,Primary,,,123,-8.011195750374446e-07
+Primary_Full_Corrected_Test,18,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,MCB,Model minus reference,F2_Architectural_Diagnostics,Primary,,,2026,-1.8708392738979068e-07
+Primary_Full_Corrected_Test,18,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,MCB,Model minus reference,F2_Architectural_Diagnostics,Primary,,,31415,-5.5044880664301195e-08
+Primary_Full_Corrected_Test,18,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,MCB,Model minus reference,F2_Architectural_Diagnostics,Primary,,,27182,-1.1608736582744716e-07
+Primary_Full_Corrected_Test,19,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,Mean_Bias_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,42,1.6873958867277276e-08
+Primary_Full_Corrected_Test,19,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,Mean_Bias_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,123,1.1795282770167696e-09
+Primary_Full_Corrected_Test,19,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,Mean_Bias_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,2026,2.832324684265038e-08
+Primary_Full_Corrected_Test,19,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,Mean_Bias_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,31415,3.347591408655468e-08
+Primary_Full_Corrected_Test,19,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,Mean_Bias_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,27182,-1.0374028719054587e-07
+Primary_Full_Corrected_Test,20,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,Scaling_Miscalibration_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,42,-4.956164481721864e-07
+Primary_Full_Corrected_Test,20,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,Scaling_Miscalibration_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,123,-8.022991033144614e-07
+Primary_Full_Corrected_Test,20,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,Scaling_Miscalibration_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,2026,-2.1540717423244105e-07
+Primary_Full_Corrected_Test,20,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,Scaling_Miscalibration_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,31415,-8.852079475085586e-08
+Primary_Full_Corrected_Test,20,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,Scaling_Miscalibration_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,27182,-1.2347078636901285e-08
+Primary_Full_Corrected_Test,21,C04,A0_Full_EMATv3,Training_Ticker_Mean,Relative forecasting skill,MSE,Model minus reference,F1_Pooled_Loss,Primary,,,42,2.1092367103871614e-07
+Primary_Full_Corrected_Test,21,C04,A0_Full_EMATv3,Training_Ticker_Mean,Relative forecasting skill,MSE,Model minus reference,F1_Pooled_Loss,Primary,,,123,6.207893665566072e-09
+Primary_Full_Corrected_Test,21,C04,A0_Full_EMATv3,Training_Ticker_Mean,Relative forecasting skill,MSE,Model minus reference,F1_Pooled_Loss,Primary,,,2026,-2.288398830301876e-07
+Primary_Full_Corrected_Test,21,C04,A0_Full_EMATv3,Training_Ticker_Mean,Relative forecasting skill,MSE,Model minus reference,F1_Pooled_Loss,Primary,,,31415,-1.7188746293602016e-08
+Primary_Full_Corrected_Test,21,C04,A0_Full_EMATv3,Training_Ticker_Mean,Relative forecasting skill,MSE,Model minus reference,F1_Pooled_Loss,Primary,,,27182,2.8031107798825615e-08
+Primary_Full_Corrected_Test,22,C04,A0_Full_EMATv3,Training_Ticker_Mean,Relative forecasting skill,MAE,Model minus reference,F1_Pooled_Loss,Primary,,,42,1.4303116095140678e-05
+Primary_Full_Corrected_Test,22,C04,A0_Full_EMATv3,Training_Ticker_Mean,Relative forecasting skill,MAE,Model minus reference,F1_Pooled_Loss,Primary,,,123,-9.35739727483606e-06
+Primary_Full_Corrected_Test,22,C04,A0_Full_EMATv3,Training_Ticker_Mean,Relative forecasting skill,MAE,Model minus reference,F1_Pooled_Loss,Primary,,,2026,-7.468946942647617e-06
+Primary_Full_Corrected_Test,22,C04,A0_Full_EMATv3,Training_Ticker_Mean,Relative forecasting skill,MAE,Model minus reference,F1_Pooled_Loss,Primary,,,31415,9.421215429235991e-07
+Primary_Full_Corrected_Test,22,C04,A0_Full_EMATv3,Training_Ticker_Mean,Relative forecasting skill,MAE,Model minus reference,F1_Pooled_Loss,Primary,,,27182,4.74162264452356e-06
+Primary_Full_Corrected_Test,23,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,42,5.477643949159555e-08
+Primary_Full_Corrected_Test,23,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,123,-4.5009675552965174e-07
+Primary_Full_Corrected_Test,23,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,2026,-3.044642972520285e-07
+Primary_Full_Corrected_Test,23,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,31415,-4.7858875364147936e-08
+Primary_Full_Corrected_Test,23,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,27182,-2.1235575664078454e-07
+Primary_Full_Corrected_Test,24,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,42,-5.032064978085712e-06
+Primary_Full_Corrected_Test,24,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,123,-2.565874349698058e-06
+Primary_Full_Corrected_Test,24,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,2026,3.719305319263913e-06
+Primary_Full_Corrected_Test,24,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,31415,3.2884606593515386e-07
+Primary_Full_Corrected_Test,24,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,27182,7.428492849676296e-06
+Primary_Full_Corrected_Test,25,C01,A0_Full_EMATv3,A1_Mean_Pooling,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,42,-4.897046023641379e-08
+Primary_Full_Corrected_Test,25,C01,A0_Full_EMATv3,A1_Mean_Pooling,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,123,-1.6320814325899197e-07
+Primary_Full_Corrected_Test,25,C01,A0_Full_EMATv3,A1_Mean_Pooling,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,2026,8.472524606887556e-08
+Primary_Full_Corrected_Test,25,C01,A0_Full_EMATv3,A1_Mean_Pooling,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,31415,-8.723266174972973e-09
+Primary_Full_Corrected_Test,25,C01,A0_Full_EMATv3,A1_Mean_Pooling,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,27182,1.6949426512830948e-07
+Primary_Full_Corrected_Test,26,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,42,5.805979255190429e-09
+Primary_Full_Corrected_Test,26,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,123,-6.133048987887144e-07
+Primary_Full_Corrected_Test,26,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,2026,-2.1973905118316212e-07
+Primary_Full_Corrected_Test,26,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,31415,-5.6582141539297915e-08
+Primary_Full_Corrected_Test,26,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,27182,-4.286149151245812e-08
+Primary_Full_Corrected_Test,27,C01,A0_Full_EMATv3,A1_Mean_Pooling,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,42,1.3843031849433446e-05
+Primary_Full_Corrected_Test,27,C01,A0_Full_EMATv3,A1_Mean_Pooling,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,123,4.218167452110723e-06
+Primary_Full_Corrected_Test,27,C01,A0_Full_EMATv3,A1_Mean_Pooling,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,2026,-6.577479077138414e-05
+Primary_Full_Corrected_Test,27,C01,A0_Full_EMATv3,A1_Mean_Pooling,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,31415,2.5203496395258783e-06
+Primary_Full_Corrected_Test,27,C01,A0_Full_EMATv3,A1_Mean_Pooling,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,27182,2.694125035021438e-05
+Primary_Full_Corrected_Test,28,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,42,-7.431007744626843e-07
+Primary_Full_Corrected_Test,28,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,123,8.699567429813293e-07
+Primary_Full_Corrected_Test,28,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,2026,-1.9900487496676595e-06
+Primary_Full_Corrected_Test,28,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,31415,1.1607128507732517e-07
+Primary_Full_Corrected_Test,28,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,27182,2.230813777890435e-08
+Primary_Full_Corrected_Test,29,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,42,-2.7072318042716675e-05
+Primary_Full_Corrected_Test,29,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,123,2.8946551656576502e-05
+Primary_Full_Corrected_Test,29,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,2026,-2.5980209037828814e-05
+Primary_Full_Corrected_Test,29,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,31415,4.267810387370563e-06
+Primary_Full_Corrected_Test,29,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,27182,2.9840085681142464e-06
+Primary_Full_Corrected_Test,30,C01,A0_Full_EMATv3,A1_Mean_Pooling,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,42,4.4458682462296574e-07
+Primary_Full_Corrected_Test,30,C01,A0_Full_EMATv3,A1_Mean_Pooling,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,123,-7.958362992905971e-08
+Primary_Full_Corrected_Test,30,C01,A0_Full_EMATv3,A1_Mean_Pooling,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,2026,9.479750040513497e-07
+Primary_Full_Corrected_Test,30,C01,A0_Full_EMATv3,A1_Mean_Pooling,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,31415,-1.2275031846926108e-08
+Primary_Full_Corrected_Test,30,C01,A0_Full_EMATv3,A1_Mean_Pooling,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,27182,1.359428344115215e-07
+Primary_Full_Corrected_Test,31,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,42,-2.9851394983956775e-07
+Primary_Full_Corrected_Test,31,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,123,7.903731130520919e-07
+Primary_Full_Corrected_Test,31,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,2026,-1.0420737456164806e-06
+Primary_Full_Corrected_Test,31,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,31415,1.0379625323059284e-07
+Primary_Full_Corrected_Test,31,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,27182,1.582509721905892e-07
+Primary_Full_Corrected_Test,32,C01,A0_Full_EMATv3,A1_Mean_Pooling,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,42,5.828527638977217e-05
+Primary_Full_Corrected_Test,32,C01,A0_Full_EMATv3,A1_Mean_Pooling,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,123,-2.3302855767512248e-05
+Primary_Full_Corrected_Test,32,C01,A0_Full_EMATv3,A1_Mean_Pooling,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,2026,-0.0008153538693562337
+Primary_Full_Corrected_Test,32,C01,A0_Full_EMATv3,A1_Mean_Pooling,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,31415,4.65432550368346e-06
+Primary_Full_Corrected_Test,32,C01,A0_Full_EMATv3,A1_Mean_Pooling,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,27182,4.81709163496137e-06
+Primary_Full_Corrected_Test,33,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,42,-7.978772139542799e-07
+Primary_Full_Corrected_Test,33,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,123,1.320053498510981e-06
+Primary_Full_Corrected_Test,33,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,2026,-1.685584452415631e-06
+Primary_Full_Corrected_Test,33,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,31415,1.639301604414731e-07
+Primary_Full_Corrected_Test,33,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,27182,2.346638944196889e-07
+Primary_Full_Corrected_Test,34,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,42,-2.2040253064630963e-05
+Primary_Full_Corrected_Test,34,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,123,3.151242600627456e-05
+Primary_Full_Corrected_Test,34,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,2026,-2.9699514357092727e-05
+Primary_Full_Corrected_Test,34,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,31415,3.938964321435409e-06
+Primary_Full_Corrected_Test,34,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,27182,-4.44448428156205e-06
+Primary_Full_Corrected_Test,35,C01,A0_Full_EMATv3,A1_Mean_Pooling,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,42,4.935572848593796e-07
+Primary_Full_Corrected_Test,35,C01,A0_Full_EMATv3,A1_Mean_Pooling,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,123,8.362451332993227e-08
+Primary_Full_Corrected_Test,35,C01,A0_Full_EMATv3,A1_Mean_Pooling,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,2026,8.632497579824742e-07
+Primary_Full_Corrected_Test,35,C01,A0_Full_EMATv3,A1_Mean_Pooling,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,31415,-3.551765671953135e-09
+Primary_Full_Corrected_Test,35,C01,A0_Full_EMATv3,A1_Mean_Pooling,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,27182,-3.355143071678798e-08
+Primary_Full_Corrected_Test,36,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,42,-3.043199290947582e-07
+Primary_Full_Corrected_Test,36,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,123,1.4036780118408062e-06
+Primary_Full_Corrected_Test,36,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,2026,-8.223346944333185e-07
+Primary_Full_Corrected_Test,36,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,31415,1.6037839476989075e-07
+Primary_Full_Corrected_Test,36,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,27182,2.0111246370304732e-07
+Primary_Full_Corrected_Test,37,C01,A0_Full_EMATv3,A1_Mean_Pooling,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,42,4.444224454033872e-05
+Primary_Full_Corrected_Test,37,C01,A0_Full_EMATv3,A1_Mean_Pooling,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,123,-2.752102321962297e-05
+Primary_Full_Corrected_Test,37,C01,A0_Full_EMATv3,A1_Mean_Pooling,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,2026,-0.0007495790785848496
+Primary_Full_Corrected_Test,37,C01,A0_Full_EMATv3,A1_Mean_Pooling,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,31415,2.133975864157582e-06
+Primary_Full_Corrected_Test,37,C01,A0_Full_EMATv3,A1_Mean_Pooling,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,27182,-2.212415871525301e-05
+Primary_Full_Corrected_Test,38,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,42,-1.0496863954624234e-07
+Primary_Full_Corrected_Test,38,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,123,-7.692832559877763e-07
+Primary_Full_Corrected_Test,38,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,2026,-1.7452661859731025e-07
+Primary_Full_Corrected_Test,38,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,31415,-3.138995332465776e-07
+Primary_Full_Corrected_Test,38,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,27182,4.5270203778409544e-08
+Primary_Full_Corrected_Test,39,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,42,-3.090830563859913e-05
+Primary_Full_Corrected_Test,39,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,123,-9.542274462363831e-06
+Primary_Full_Corrected_Test,39,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,2026,4.531090560250597e-06
+Primary_Full_Corrected_Test,39,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,31415,-1.3095352878640665e-06
+Primary_Full_Corrected_Test,39,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,27182,4.006970456970835e-06
+Primary_Full_Corrected_Test,40,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,42,9.373609456465922e-08
+Primary_Full_Corrected_Test,40,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,123,-3.224662234320326e-07
+Primary_Full_Corrected_Test,40,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,2026,-2.3458360720078563e-08
+Primary_Full_Corrected_Test,40,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,31415,-3.601487469868426e-08
+Primary_Full_Corrected_Test,40,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,27182,-1.5915560273227701e-07
+Primary_Full_Corrected_Test,41,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,42,-1.1232544981443304e-08
+Primary_Full_Corrected_Test,41,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,123,-1.0917494794198514e-06
+Primary_Full_Corrected_Test,41,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,2026,-1.9798497931746132e-07
+Primary_Full_Corrected_Test,41,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,31415,-3.49914407945343e-07
+Primary_Full_Corrected_Test,41,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,27182,-1.1388539895399479e-07
+Primary_Full_Corrected_Test,42,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,42,-0.00018226593600680064
+Primary_Full_Corrected_Test,42,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,123,5.812691682623562e-06
+Primary_Full_Corrected_Test,42,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,2026,3.594355577137042e-05
+Primary_Full_Corrected_Test,42,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,31415,-7.728609853810929e-07
+Primary_Full_Corrected_Test,42,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,27182,2.93310287489654e-05
+Primary_Full_Corrected_Test,43,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,42,-1.0160833246611138e-06
+Primary_Full_Corrected_Test,43,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,123,8.370528545985519e-07
+Primary_Full_Corrected_Test,43,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,2026,-2.858650135800669e-07
+Primary_Full_Corrected_Test,43,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,31415,1.4877562567144724e-06
+Primary_Full_Corrected_Test,43,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,27182,-3.8596033530343007e-07
+Primary_Full_Corrected_Test,44,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,42,-5.913886670658175e-05
+Primary_Full_Corrected_Test,44,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,123,3.2398250345594404e-05
+Primary_Full_Corrected_Test,44,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,2026,1.2299877568735032e-05
+Primary_Full_Corrected_Test,44,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,31415,2.846757867006576e-05
+Primary_Full_Corrected_Test,44,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,27182,-1.6831538197970702e-05
+Primary_Full_Corrected_Test,45,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,42,1.4913018746176028e-07
+Primary_Full_Corrected_Test,45,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,123,-3.328781811555898e-07
+Primary_Full_Corrected_Test,45,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,2026,8.784454630608614e-07
+Primary_Full_Corrected_Test,45,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,31415,-1.5873044037256976e-06
+Primary_Full_Corrected_Test,45,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,27182,-2.200685785938674e-06
+Primary_Full_Corrected_Test,46,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,42,-8.669531371992326e-07
+Primary_Full_Corrected_Test,46,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,123,5.041746734428857e-07
+Primary_Full_Corrected_Test,46,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,2026,5.925804494808233e-07
+Primary_Full_Corrected_Test,46,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,31415,-9.954814701112913e-08
+Primary_Full_Corrected_Test,46,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,27182,-2.58664612124199e-06
+Primary_Full_Corrected_Test,47,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,42,-0.0006340301772141988
+Primary_Full_Corrected_Test,47,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,123,3.290083592862161e-05
+Primary_Full_Corrected_Test,47,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,2026,0.0002471445643631437
+Primary_Full_Corrected_Test,47,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,31415,-0.00014100737319955255
+Primary_Full_Corrected_Test,47,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,27182,8.738897304777951e-05
+Primary_Full_Corrected_Test,48,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,42,-9.111146851148715e-07
+Primary_Full_Corrected_Test,48,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,123,1.6063361105863282e-06
+Primary_Full_Corrected_Test,48,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,2026,-1.1133839498275668e-07
+Primary_Full_Corrected_Test,48,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,31415,1.80165578996105e-06
+Primary_Full_Corrected_Test,48,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,27182,-4.312305390818396e-07
+Primary_Full_Corrected_Test,49,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,42,-2.823056106798262e-05
+Primary_Full_Corrected_Test,49,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,123,4.1940524807958235e-05
+Primary_Full_Corrected_Test,49,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,2026,7.768787008484435e-06
+Primary_Full_Corrected_Test,49,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,31415,2.9777113957929827e-05
+Primary_Full_Corrected_Test,49,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,27182,-2.0838508654941537e-05
+Primary_Full_Corrected_Test,50,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,42,5.5394092897101054e-08
+Primary_Full_Corrected_Test,50,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,123,-1.0411957723557226e-08
+Primary_Full_Corrected_Test,50,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,2026,9.0190382378094e-07
+Primary_Full_Corrected_Test,50,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,31415,-1.5512895290270135e-06
+Primary_Full_Corrected_Test,50,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,27182,-2.0415301832063967e-06
+Primary_Full_Corrected_Test,51,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,42,-8.557205922177893e-07
+Primary_Full_Corrected_Test,51,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,123,1.5959241528627371e-06
+Primary_Full_Corrected_Test,51,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,2026,7.905654287982847e-07
+Primary_Full_Corrected_Test,51,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,31415,2.503662609342139e-07
+Primary_Full_Corrected_Test,51,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,27182,-2.4727607222879953e-06
+Primary_Full_Corrected_Test,52,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,42,-0.00045176424120739814
+Primary_Full_Corrected_Test,52,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,123,2.708814424599805e-05
+Primary_Full_Corrected_Test,52,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,2026,0.00021120100859177332
+Primary_Full_Corrected_Test,52,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,31415,-0.00014023451221417145
+Primary_Full_Corrected_Test,52,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,27182,5.8057944298814114e-05
+Primary_Full_Corrected_Test,53,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,42,-1.381821707526626e-07
+Primary_Full_Corrected_Test,53,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,123,-1.0262579855550651e-07
+Primary_Full_Corrected_Test,53,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,2026,-3.389411009053849e-07
+Primary_Full_Corrected_Test,53,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,31415,3.837158797078755e-07
+Primary_Full_Corrected_Test,53,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,27182,-3.6015559854140613e-07
+Primary_Full_Corrected_Test,54,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,42,2.2272223140079594e-06
+Primary_Full_Corrected_Test,54,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,123,7.473334437436974e-07
+Primary_Full_Corrected_Test,54,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,2026,7.979522538652944e-06
+Primary_Full_Corrected_Test,54,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,31415,1.6045887979571072e-06
+Primary_Full_Corrected_Test,54,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,27182,-2.1102545582768473e-06
+Primary_Full_Corrected_Test,55,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,42,-6.429500967942743e-08
+Primary_Full_Corrected_Test,55,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,123,-1.2306334343334404e-07
+Primary_Full_Corrected_Test,55,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,2026,1.5285809962470946e-08
+Primary_Full_Corrected_Test,55,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,31415,-2.9728144010295387e-08
+Primary_Full_Corrected_Test,55,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,27182,1.9995778796635537e-07
+Primary_Full_Corrected_Test,56,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,42,-2.0247718043209404e-07
+Primary_Full_Corrected_Test,56,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,123,-2.256891419889319e-07
+Primary_Full_Corrected_Test,56,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,2026,-3.2365529094297106e-07
+Primary_Full_Corrected_Test,56,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,31415,3.539877356975844e-07
+Primary_Full_Corrected_Test,56,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,27182,-1.60197810574989e-07
+Primary_Full_Corrected_Test,57,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,42,-3.045883624125781e-05
+Primary_Full_Corrected_Test,57,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,123,2.155528208472508e-06
+Primary_Full_Corrected_Test,57,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,2026,-4.8413185180345205e-05
+Primary_Full_Corrected_Test,57,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,31415,-3.487485083734996e-06
+Primary_Full_Corrected_Test,57,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,27182,3.848831733205182e-05
+Primary_Full_Corrected_Test,58,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,42,-1.1964346611874073e-06
+Primary_Full_Corrected_Test,58,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,123,-2.2711127115909073e-06
+Primary_Full_Corrected_Test,58,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,2026,-1.417744558467835e-06
+Primary_Full_Corrected_Test,58,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,31415,1.824610416231384e-07
+Primary_Full_Corrected_Test,58,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,27182,-1.247579941546402e-07
+Primary_Full_Corrected_Test,59,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,42,-2.7791266984412977e-05
+Primary_Full_Corrected_Test,59,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,123,-5.1693147528869554e-05
+Primary_Full_Corrected_Test,59,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,2026,-1.3812360435057e-05
+Primary_Full_Corrected_Test,59,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,31415,-1.3090297954244934e-06
+Primary_Full_Corrected_Test,59,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,27182,-3.816298541044552e-06
+Primary_Full_Corrected_Test,60,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,42,-5.618468475475404e-07
+Primary_Full_Corrected_Test,60,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,123,-1.2804674207616853e-06
+Primary_Full_Corrected_Test,60,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,2026,5.65491341233516e-07
+Primary_Full_Corrected_Test,60,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,31415,2.7738473248098652e-08
+Primary_Full_Corrected_Test,60,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,27182,1.2830243935297595e-07
+Primary_Full_Corrected_Test,61,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,42,-1.7582815087347922e-06
+Primary_Full_Corrected_Test,61,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,123,-3.5515801323527125e-06
+Primary_Full_Corrected_Test,61,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,2026,-8.522532172343757e-07
+Primary_Full_Corrected_Test,61,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,31415,2.10199514871606e-07
+Primary_Full_Corrected_Test,61,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,27182,3.544445198404625e-09
+Primary_Full_Corrected_Test,62,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,42,-0.00013192648700031105
+Primary_Full_Corrected_Test,62,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,123,-2.8822765520429832e-05
+Primary_Full_Corrected_Test,62,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,2026,-0.00012126018944647884
+Primary_Full_Corrected_Test,62,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,31415,-5.562192991186263e-06
+Primary_Full_Corrected_Test,62,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,27182,8.725439579968566e-05
+Primary_Full_Corrected_Test,63,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,42,-1.0582524904347447e-06
+Primary_Full_Corrected_Test,63,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,123,-2.168486913035401e-06
+Primary_Full_Corrected_Test,63,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,2026,-1.07880345756245e-06
+Primary_Full_Corrected_Test,63,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,31415,-2.0125483808473713e-07
+Primary_Full_Corrected_Test,63,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,27182,2.3539760438676593e-07
+Primary_Full_Corrected_Test,64,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,42,-3.0018489298420936e-05
+Primary_Full_Corrected_Test,64,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,123,-5.244048097261325e-05
+Primary_Full_Corrected_Test,64,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,2026,-2.1791882973709945e-05
+Primary_Full_Corrected_Test,64,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,31415,-2.9136185933816006e-06
+Primary_Full_Corrected_Test,64,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,27182,-1.7060439827677049e-06
+Primary_Full_Corrected_Test,65,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,42,-4.97551837868113e-07
+Primary_Full_Corrected_Test,65,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,123,-1.1574040773283413e-06
+Primary_Full_Corrected_Test,65,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,2026,5.502055312710451e-07
+Primary_Full_Corrected_Test,65,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,31415,5.746661725839404e-08
+Primary_Full_Corrected_Test,65,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,27182,-7.165534861337942e-08
+Primary_Full_Corrected_Test,66,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,42,-1.5558043283026983e-06
+Primary_Full_Corrected_Test,66,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,123,-3.3258909903637807e-06
+Primary_Full_Corrected_Test,66,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,2026,-5.285979262914046e-07
+Primary_Full_Corrected_Test,66,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,31415,-1.437882208259784e-07
+Primary_Full_Corrected_Test,66,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,27182,1.6374225577339363e-07
+Primary_Full_Corrected_Test,67,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,42,-0.00010146765075905322
+Primary_Full_Corrected_Test,67,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,123,-3.097829372890234e-05
+Primary_Full_Corrected_Test,67,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,2026,-7.284700426613363e-05
+Primary_Full_Corrected_Test,67,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,31415,-2.0747079074512668e-06
+Primary_Full_Corrected_Test,67,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,27182,4.876607846763384e-05
+Correction_Unexposed_Sensitivity,0,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,MSE,Model minus reference,F1_Pooled_Loss,Primary,,,42,2.492177039038854e-07
+Correction_Unexposed_Sensitivity,0,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,MSE,Model minus reference,F1_Pooled_Loss,Primary,,,123,-1.5719849785726246e-07
+Correction_Unexposed_Sensitivity,0,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,MSE,Model minus reference,F1_Pooled_Loss,Primary,,,2026,-4.938432596881073e-07
+Correction_Unexposed_Sensitivity,0,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,MSE,Model minus reference,F1_Pooled_Loss,Primary,,,31415,-5.5811821358562556e-08
+Correction_Unexposed_Sensitivity,0,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,MSE,Model minus reference,F1_Pooled_Loss,Primary,,,27182,-2.4421638832668353e-07
+Correction_Unexposed_Sensitivity,1,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,MAE,Model minus reference,F1_Pooled_Loss,Primary,,,42,1.355276454160885e-05
+Correction_Unexposed_Sensitivity,1,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,MAE,Model minus reference,F1_Pooled_Loss,Primary,,,123,-1.903843335292199e-05
+Correction_Unexposed_Sensitivity,1,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,MAE,Model minus reference,F1_Pooled_Loss,Primary,,,2026,-2.3406338180669353e-05
+Correction_Unexposed_Sensitivity,1,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,MAE,Model minus reference,F1_Pooled_Loss,Primary,,,31415,-3.7638070576693355e-06
+Correction_Unexposed_Sensitivity,1,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,MAE,Model minus reference,F1_Pooled_Loss,Primary,,,27182,-1.4441257009717781e-05
+Correction_Unexposed_Sensitivity,2,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,Forecast_SD,Model minus reference,F2_Architectural_Diagnostics,Primary,,,42,6.873344209942228e-05
+Correction_Unexposed_Sensitivity,2,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,Forecast_SD,Model minus reference,F2_Architectural_Diagnostics,Primary,,,123,0.00016863212579079504
+Correction_Unexposed_Sensitivity,2,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,Forecast_SD,Model minus reference,F2_Architectural_Diagnostics,Primary,,,2026,-0.00017655897225538829
+Correction_Unexposed_Sensitivity,2,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,Forecast_SD,Model minus reference,F2_Architectural_Diagnostics,Primary,,,31415,4.551193634719664e-06
+Correction_Unexposed_Sensitivity,2,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,Forecast_SD,Model minus reference,F2_Architectural_Diagnostics,Primary,,,27182,0.00022884440477461467
+Correction_Unexposed_Sensitivity,3,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,RES,Model minus reference,F2_Architectural_Diagnostics,Primary,,,42,3.347409815198869e-08
+Correction_Unexposed_Sensitivity,3,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,RES,Model minus reference,F2_Architectural_Diagnostics,Primary,,,123,-8.512640255519834e-08
+Correction_Unexposed_Sensitivity,3,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,RES,Model minus reference,F2_Architectural_Diagnostics,Primary,,,2026,5.320625880749799e-08
+Correction_Unexposed_Sensitivity,3,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,RES,Model minus reference,F2_Architectural_Diagnostics,Primary,,,31415,-9.460444702885392e-10
+Correction_Unexposed_Sensitivity,3,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,RES,Model minus reference,F2_Architectural_Diagnostics,Primary,,,27182,7.57699442377306e-08
+Correction_Unexposed_Sensitivity,4,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,MCB,Model minus reference,F2_Architectural_Diagnostics,Primary,,,42,2.8269180205585364e-07
+Correction_Unexposed_Sensitivity,4,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,MCB,Model minus reference,F2_Architectural_Diagnostics,Primary,,,123,-2.423249004123868e-07
+Correction_Unexposed_Sensitivity,4,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,MCB,Model minus reference,F2_Architectural_Diagnostics,Primary,,,2026,-4.406370008806079e-07
+Correction_Unexposed_Sensitivity,4,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,MCB,Model minus reference,F2_Architectural_Diagnostics,Primary,,,31415,-5.6757865828754795e-08
+Correction_Unexposed_Sensitivity,4,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,MCB,Model minus reference,F2_Architectural_Diagnostics,Primary,,,27182,-1.6844644408881053e-07
+Correction_Unexposed_Sensitivity,5,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,Mean_Bias_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,42,2.789592668762459e-07
+Correction_Unexposed_Sensitivity,5,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,Mean_Bias_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,123,-2.9596528348296687e-07
+Correction_Unexposed_Sensitivity,5,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,Mean_Bias_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,2026,-2.4453060198198524e-07
+Correction_Unexposed_Sensitivity,5,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,Mean_Bias_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,31415,-5.499604217700256e-08
+Correction_Unexposed_Sensitivity,5,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,Mean_Bias_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,27182,-1.6740097374108645e-07
+Correction_Unexposed_Sensitivity,6,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,Scaling_Miscalibration_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,42,3.732535179607721e-09
+Correction_Unexposed_Sensitivity,6,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,Scaling_Miscalibration_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,123,5.364038307058004e-08
+Correction_Unexposed_Sensitivity,6,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,Scaling_Miscalibration_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,2026,-1.9610639889862264e-07
+Correction_Unexposed_Sensitivity,6,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,Scaling_Miscalibration_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,31415,-1.761823651752189e-09
+Correction_Unexposed_Sensitivity,6,C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,Scaling_Miscalibration_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,27182,-1.0454703477240986e-09
+Correction_Unexposed_Sensitivity,7,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,MSE,Model minus reference,F1_Pooled_Loss,Primary,,,42,1.3220173914385482e-07
+Correction_Unexposed_Sensitivity,7,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,MSE,Model minus reference,F1_Pooled_Loss,Primary,,,123,-1.6329727141217612e-07
+Correction_Unexposed_Sensitivity,7,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,MSE,Model minus reference,F1_Pooled_Loss,Primary,,,2026,-1.918066143347856e-07
+Correction_Unexposed_Sensitivity,7,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,MSE,Model minus reference,F1_Pooled_Loss,Primary,,,31415,-4.883073929283716e-08
+Correction_Unexposed_Sensitivity,7,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,MSE,Model minus reference,F1_Pooled_Loss,Primary,,,27182,1.7715987556633978e-07
+Correction_Unexposed_Sensitivity,8,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,MAE,Model minus reference,F1_Pooled_Loss,Primary,,,42,-1.3160116162270682e-05
+Correction_Unexposed_Sensitivity,8,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,MAE,Model minus reference,F1_Pooled_Loss,Primary,,,123,-1.9336257404849178e-05
+Correction_Unexposed_Sensitivity,8,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,MAE,Model minus reference,F1_Pooled_Loss,Primary,,,2026,-9.197563063155847e-06
+Correction_Unexposed_Sensitivity,8,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,MAE,Model minus reference,F1_Pooled_Loss,Primary,,,31415,-6.019540835434933e-06
+Correction_Unexposed_Sensitivity,8,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,MAE,Model minus reference,F1_Pooled_Loss,Primary,,,27182,1.0018582176340649e-05
+Correction_Unexposed_Sensitivity,9,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,Forecast_SD,Model minus reference,F2_Architectural_Diagnostics,Primary,,,42,-0.0007954220436037097
+Correction_Unexposed_Sensitivity,9,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,Forecast_SD,Model minus reference,F2_Architectural_Diagnostics,Primary,,,123,-0.00010877421728894515
+Correction_Unexposed_Sensitivity,9,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,Forecast_SD,Model minus reference,F2_Architectural_Diagnostics,Primary,,,2026,0.00019713588200122369
+Correction_Unexposed_Sensitivity,9,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,Forecast_SD,Model minus reference,F2_Architectural_Diagnostics,Primary,,,31415,-0.0003673836921876166
+Correction_Unexposed_Sensitivity,9,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,Forecast_SD,Model minus reference,F2_Architectural_Diagnostics,Primary,,,27182,0.00022841340397057326
+Correction_Unexposed_Sensitivity,10,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,RES,Model minus reference,F2_Architectural_Diagnostics,Primary,,,42,-1.458183925715508e-07
+Correction_Unexposed_Sensitivity,10,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,RES,Model minus reference,F2_Architectural_Diagnostics,Primary,,,123,3.1965296507029085e-09
+Correction_Unexposed_Sensitivity,10,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,RES,Model minus reference,F2_Architectural_Diagnostics,Primary,,,2026,5.421089862008771e-08
+Correction_Unexposed_Sensitivity,10,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,RES,Model minus reference,F2_Architectural_Diagnostics,Primary,,,31415,-4.921507049614302e-08
+Correction_Unexposed_Sensitivity,10,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,RES,Model minus reference,F2_Architectural_Diagnostics,Primary,,,27182,-2.118318999238573e-07
+Correction_Unexposed_Sensitivity,11,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,MCB,Model minus reference,F2_Architectural_Diagnostics,Primary,,,42,-1.3616653427641756e-08
+Correction_Unexposed_Sensitivity,11,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,MCB,Model minus reference,F2_Architectural_Diagnostics,Primary,,,123,-1.6010074176148916e-07
+Correction_Unexposed_Sensitivity,11,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,MCB,Model minus reference,F2_Architectural_Diagnostics,Primary,,,2026,-1.3759571571465764e-07
+Correction_Unexposed_Sensitivity,11,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,MCB,Model minus reference,F2_Architectural_Diagnostics,Primary,,,31415,-9.80458097887611e-08
+Correction_Unexposed_Sensitivity,11,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,MCB,Model minus reference,F2_Architectural_Diagnostics,Primary,,,27182,-3.467202435738503e-08
+Correction_Unexposed_Sensitivity,12,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,Mean_Bias_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,42,2.0975026684182575e-07
+Correction_Unexposed_Sensitivity,12,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,Mean_Bias_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,123,-1.4363764477667096e-07
+Correction_Unexposed_Sensitivity,12,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,Mean_Bias_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,2026,-1.376856701185009e-07
+Correction_Unexposed_Sensitivity,12,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,Mean_Bias_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,31415,-8.953424069742545e-08
+Correction_Unexposed_Sensitivity,12,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,Mean_Bias_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,27182,1.9550054037505504e-07
+Correction_Unexposed_Sensitivity,13,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,Scaling_Miscalibration_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,42,-2.233669202694675e-07
+Correction_Unexposed_Sensitivity,13,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,Scaling_Miscalibration_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,123,-1.646309698481822e-08
+Correction_Unexposed_Sensitivity,13,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,Scaling_Miscalibration_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,2026,8.99544038432648e-11
+Correction_Unexposed_Sensitivity,13,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,Scaling_Miscalibration_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,31415,-8.511569091335606e-09
+Correction_Unexposed_Sensitivity,13,C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,Scaling_Miscalibration_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,27182,-2.3017256473244007e-07
+Correction_Unexposed_Sensitivity,14,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,MSE,Model minus reference,F1_Pooled_Loss,Primary,,,42,-3.1306719419939137e-07
+Correction_Unexposed_Sensitivity,14,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,MSE,Model minus reference,F1_Pooled_Loss,Primary,,,123,-6.640650172081352e-07
+Correction_Unexposed_Sensitivity,14,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,MSE,Model minus reference,F1_Pooled_Loss,Primary,,,2026,-2.8196024917469644e-07
+Correction_Unexposed_Sensitivity,14,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,MSE,Model minus reference,F1_Pooled_Loss,Primary,,,31415,-3.480901851693951e-08
+Correction_Unexposed_Sensitivity,14,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,MSE,Model minus reference,F1_Pooled_Loss,Primary,,,27182,-1.9073959774034755e-07
+Correction_Unexposed_Sensitivity,15,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,MAE,Model minus reference,F1_Pooled_Loss,Primary,,,42,-1.3845327443959277e-05
+Correction_Unexposed_Sensitivity,15,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,MAE,Model minus reference,F1_Pooled_Loss,Primary,,,123,-2.952086180202894e-05
+Correction_Unexposed_Sensitivity,15,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,MAE,Model minus reference,F1_Pooled_Loss,Primary,,,2026,-2.138017421871724e-07
+Correction_Unexposed_Sensitivity,15,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,MAE,Model minus reference,F1_Pooled_Loss,Primary,,,31415,-1.291949808784193e-07
+Correction_Unexposed_Sensitivity,15,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,MAE,Model minus reference,F1_Pooled_Loss,Primary,,,27182,-1.0433733008484436e-05
+Correction_Unexposed_Sensitivity,16,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,Forecast_SD,Model minus reference,F2_Architectural_Diagnostics,Primary,,,42,-0.00010432457254177645
+Correction_Unexposed_Sensitivity,16,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,Forecast_SD,Model minus reference,F2_Architectural_Diagnostics,Primary,,,123,-0.00032996694178528545
+Correction_Unexposed_Sensitivity,16,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,Forecast_SD,Model minus reference,F2_Architectural_Diagnostics,Primary,,,2026,-0.00031648519592791937
+Correction_Unexposed_Sensitivity,16,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,Forecast_SD,Model minus reference,F2_Architectural_Diagnostics,Primary,,,31415,-0.00029111263613500405
+Correction_Unexposed_Sensitivity,16,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,Forecast_SD,Model minus reference,F2_Architectural_Diagnostics,Primary,,,27182,0.0001824632996127717
+Correction_Unexposed_Sensitivity,17,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,RES,Model minus reference,F2_Architectural_Diagnostics,Primary,,,42,-1.7448984637279465e-07
+Correction_Unexposed_Sensitivity,17,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,RES,Model minus reference,F2_Architectural_Diagnostics,Primary,,,123,-1.4359288527679924e-07
+Correction_Unexposed_Sensitivity,17,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,RES,Model minus reference,F2_Architectural_Diagnostics,Primary,,,2026,5.4461156247128576e-08
+Correction_Unexposed_Sensitivity,17,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,RES,Model minus reference,F2_Architectural_Diagnostics,Primary,,,31415,1.1303561984209846e-08
+Correction_Unexposed_Sensitivity,17,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,RES,Model minus reference,F2_Architectural_Diagnostics,Primary,,,27182,7.070871968789096e-08
+Correction_Unexposed_Sensitivity,18,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,MCB,Model minus reference,F2_Architectural_Diagnostics,Primary,,,42,-4.875570405721125e-07
+Correction_Unexposed_Sensitivity,18,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,MCB,Model minus reference,F2_Architectural_Diagnostics,Primary,,,123,-8.076579024849014e-07
+Correction_Unexposed_Sensitivity,18,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,MCB,Model minus reference,F2_Architectural_Diagnostics,Primary,,,2026,-2.2749909292746355e-07
+Correction_Unexposed_Sensitivity,18,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,MCB,Model minus reference,F2_Architectural_Diagnostics,Primary,,,31415,-2.3505456532525813e-08
+Correction_Unexposed_Sensitivity,18,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,MCB,Model minus reference,F2_Architectural_Diagnostics,Primary,,,27182,-1.2003087805221196e-07
+Correction_Unexposed_Sensitivity,19,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,Mean_Bias_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,42,1.3602498651645023e-08
+Correction_Unexposed_Sensitivity,19,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,Mean_Bias_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,123,2.9373264653352434e-08
+Correction_Unexposed_Sensitivity,19,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,Mean_Bias_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,2026,9.394602924356428e-08
+Correction_Unexposed_Sensitivity,19,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,Mean_Bias_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,31415,3.961890678330352e-08
+Correction_Unexposed_Sensitivity,19,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,Mean_Bias_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,27182,-1.1994833488656191e-07
+Correction_Unexposed_Sensitivity,20,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,Scaling_Miscalibration_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,42,-5.011595392237576e-07
+Correction_Unexposed_Sensitivity,20,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,Scaling_Miscalibration_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,123,-8.370311671382539e-07
+Correction_Unexposed_Sensitivity,20,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,Scaling_Miscalibration_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,2026,-3.2144512217102786e-07
+Correction_Unexposed_Sensitivity,20,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,Scaling_Miscalibration_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,31415,-6.31243633158293e-08
+Correction_Unexposed_Sensitivity,20,C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,Scaling_Miscalibration_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,,27182,-8.254316565006105e-11
+Correction_Unexposed_Sensitivity,21,C04,A0_Full_EMATv3,Training_Ticker_Mean,Relative forecasting skill,MSE,Model minus reference,F1_Pooled_Loss,Primary,,,42,2.8090414719728757e-07
+Correction_Unexposed_Sensitivity,21,C04,A0_Full_EMATv3,Training_Ticker_Mean,Relative forecasting skill,MSE,Model minus reference,F1_Pooled_Loss,Primary,,,123,-1.1118266427990087e-07
+Correction_Unexposed_Sensitivity,21,C04,A0_Full_EMATv3,Training_Ticker_Mean,Relative forecasting skill,MSE,Model minus reference,F1_Pooled_Loss,Primary,,,2026,-2.0072260149413506e-07
+Correction_Unexposed_Sensitivity,21,C04,A0_Full_EMATv3,Training_Ticker_Mean,Relative forecasting skill,MSE,Model minus reference,F1_Pooled_Loss,Primary,,,31415,-1.137843112509725e-08
+Correction_Unexposed_Sensitivity,21,C04,A0_Full_EMATv3,Training_Ticker_Mean,Relative forecasting skill,MSE,Model minus reference,F1_Pooled_Loss,Primary,,,27182,7.032212764361491e-08
+Correction_Unexposed_Sensitivity,22,C04,A0_Full_EMATv3,Training_Ticker_Mean,Relative forecasting skill,MAE,Model minus reference,F1_Pooled_Loss,Primary,,,42,1.7401788911257723e-05
+Correction_Unexposed_Sensitivity,22,C04,A0_Full_EMATv3,Training_Ticker_Mean,Relative forecasting skill,MAE,Model minus reference,F1_Pooled_Loss,Primary,,,123,-1.296668569130549e-05
+Correction_Unexposed_Sensitivity,22,C04,A0_Full_EMATv3,Training_Ticker_Mean,Relative forecasting skill,MAE,Model minus reference,F1_Pooled_Loss,Primary,,,2026,-7.691429847293818e-06
+Correction_Unexposed_Sensitivity,22,C04,A0_Full_EMATv3,Training_Ticker_Mean,Relative forecasting skill,MAE,Model minus reference,F1_Pooled_Loss,Primary,,,31415,1.3617964345763456e-06
+Correction_Unexposed_Sensitivity,22,C04,A0_Full_EMATv3,Training_Ticker_Mean,Relative forecasting skill,MAE,Model minus reference,F1_Pooled_Loss,Primary,,,27182,6.639621807762522e-06
+Correction_Unexposed_Sensitivity,23,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,42,9.781124396689611e-08
+Correction_Unexposed_Sensitivity,23,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,123,-6.662414713267902e-07
+Correction_Unexposed_Sensitivity,23,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,2026,-4.7376427411612845e-07
+Correction_Unexposed_Sensitivity,23,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,31415,-7.578496836387083e-08
+Correction_Unexposed_Sensitivity,23,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,27182,-2.5929567663829627e-07
+Correction_Unexposed_Sensitivity,24,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,42,-3.8972715337721314e-06
+Correction_Unexposed_Sensitivity,24,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,123,-1.0066658228681177e-05
+Correction_Unexposed_Sensitivity,24,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,2026,-2.186415448702725e-06
+Correction_Unexposed_Sensitivity,24,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,31415,-5.912139514098469e-07
+Correction_Unexposed_Sensitivity,24,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,27182,4.708739515489613e-06
+Correction_Unexposed_Sensitivity,25,C01,A0_Full_EMATv3,A1_Mean_Pooling,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,42,-3.560959497810334e-08
+Correction_Unexposed_Sensitivity,25,C01,A0_Full_EMATv3,A1_Mean_Pooling,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,123,-7.86403917912748e-08
+Correction_Unexposed_Sensitivity,25,C01,A0_Full_EMATv3,A1_Mean_Pooling,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,2026,9.070026190421452e-08
+Correction_Unexposed_Sensitivity,25,C01,A0_Full_EMATv3,A1_Mean_Pooling,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,31415,1.0414607163806673e-07
+Correction_Unexposed_Sensitivity,25,C01,A0_Full_EMATv3,A1_Mean_Pooling,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,27182,7.130530124919366e-08
+Correction_Unexposed_Sensitivity,26,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,42,6.220164898892019e-08
+Correction_Unexposed_Sensitivity,26,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,123,-7.448818631180827e-07
+Correction_Unexposed_Sensitivity,26,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,2026,-3.8306401221189544e-07
+Correction_Unexposed_Sensitivity,26,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,31415,2.8361103273937974e-08
+Correction_Unexposed_Sensitivity,26,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,27182,-1.8799037538912785e-07
+Correction_Unexposed_Sensitivity,27,C01,A0_Full_EMATv3,A1_Mean_Pooling,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,42,1.2605046561188206e-05
+Correction_Unexposed_Sensitivity,27,C01,A0_Full_EMATv3,A1_Mean_Pooling,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,123,8.443442189607373e-06
+Correction_Unexposed_Sensitivity,27,C01,A0_Full_EMATv3,A1_Mean_Pooling,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,2026,-3.7190655541147476e-05
+Correction_Unexposed_Sensitivity,27,C01,A0_Full_EMATv3,A1_Mean_Pooling,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,31415,2.3370824737988337e-06
+Correction_Unexposed_Sensitivity,27,C01,A0_Full_EMATv3,A1_Mean_Pooling,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,27182,3.1465821459777585e-05
+Correction_Unexposed_Sensitivity,28,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,42,-7.965046867356102e-07
+Correction_Unexposed_Sensitivity,28,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,123,8.445852457523669e-07
+Correction_Unexposed_Sensitivity,28,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,2026,-9.839894646879188e-07
+Correction_Unexposed_Sensitivity,28,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,31415,1.198206513596423e-07
+Correction_Unexposed_Sensitivity,28,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,27182,7.089504153564219e-08
+Correction_Unexposed_Sensitivity,29,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,42,-2.8473253810603824e-05
+Correction_Unexposed_Sensitivity,29,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,123,3.0376132229699773e-05
+Correction_Unexposed_Sensitivity,29,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,2026,-1.5492065884331607e-05
+Correction_Unexposed_Sensitivity,29,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,31415,4.5162897556860065e-06
+Correction_Unexposed_Sensitivity,29,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,27182,6.433539136596611e-06
+Correction_Unexposed_Sensitivity,30,C01,A0_Full_EMATv3,A1_Mean_Pooling,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,42,5.535985084400406e-07
+Correction_Unexposed_Sensitivity,30,C01,A0_Full_EMATv3,A1_Mean_Pooling,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,123,-1.022556264530386e-07
+Correction_Unexposed_Sensitivity,30,C01,A0_Full_EMATv3,A1_Mean_Pooling,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,2026,4.1648129283294987e-07
+Correction_Unexposed_Sensitivity,30,C01,A0_Full_EMATv3,A1_Mean_Pooling,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,31415,-5.7045372287982565e-08
+Correction_Unexposed_Sensitivity,30,C01,A0_Full_EMATv3,A1_Mean_Pooling,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,27182,7.609891475727824e-08
+Correction_Unexposed_Sensitivity,31,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,42,-2.429061782954309e-07
+Correction_Unexposed_Sensitivity,31,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,123,7.423296192992498e-07
+Correction_Unexposed_Sensitivity,31,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,2026,-5.675081718551186e-07
+Correction_Unexposed_Sensitivity,31,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,31415,6.277527907179823e-08
+Correction_Unexposed_Sensitivity,31,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,27182,1.46993956292931e-07
+Correction_Unexposed_Sensitivity,32,C01,A0_Full_EMATv3,A1_Mean_Pooling,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,42,5.597007457192552e-05
+Correction_Unexposed_Sensitivity,32,C01,A0_Full_EMATv3,A1_Mean_Pooling,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,123,-1.034018141700353e-05
+Correction_Unexposed_Sensitivity,32,C01,A0_Full_EMATv3,A1_Mean_Pooling,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,2026,-0.0005986378042907259
+Correction_Unexposed_Sensitivity,32,C01,A0_Full_EMATv3,A1_Mean_Pooling,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,31415,5.189175130452536e-06
+Correction_Unexposed_Sensitivity,32,C01,A0_Full_EMATv3,A1_Mean_Pooling,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,27182,5.537062276371463e-06
+Correction_Unexposed_Sensitivity,33,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,42,-8.943159307025063e-07
+Correction_Unexposed_Sensitivity,33,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,123,1.5108267170791572e-06
+Correction_Unexposed_Sensitivity,33,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,2026,-5.102251905717903e-07
+Correction_Unexposed_Sensitivity,33,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,31415,1.9560561972351313e-07
+Correction_Unexposed_Sensitivity,33,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,27182,3.3019071817393846e-07
+Correction_Unexposed_Sensitivity,34,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,42,-2.4575982276831693e-05
+Correction_Unexposed_Sensitivity,34,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,123,4.044279045838095e-05
+Correction_Unexposed_Sensitivity,34,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,2026,-1.3305650435628882e-05
+Correction_Unexposed_Sensitivity,34,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,31415,5.1075037070958534e-06
+Correction_Unexposed_Sensitivity,34,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,27182,1.7247996211069982e-06
+Correction_Unexposed_Sensitivity,35,C01,A0_Full_EMATv3,A1_Mean_Pooling,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,42,5.892081034181439e-07
+Correction_Unexposed_Sensitivity,35,C01,A0_Full_EMATv3,A1_Mean_Pooling,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,123,-2.3615234661763785e-08
+Correction_Unexposed_Sensitivity,35,C01,A0_Full_EMATv3,A1_Mean_Pooling,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,2026,3.2578103092873534e-07
+Correction_Unexposed_Sensitivity,35,C01,A0_Full_EMATv3,A1_Mean_Pooling,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,31415,-1.611914439260493e-07
+Correction_Unexposed_Sensitivity,35,C01,A0_Full_EMATv3,A1_Mean_Pooling,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,27182,4.793613508084583e-09
+Correction_Unexposed_Sensitivity,36,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,42,-3.051078272843511e-07
+Correction_Unexposed_Sensitivity,36,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,123,1.4872114824173326e-06
+Correction_Unexposed_Sensitivity,36,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,2026,-1.8444415964322314e-07
+Correction_Unexposed_Sensitivity,36,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,31415,3.4414175797860255e-08
+Correction_Unexposed_Sensitivity,36,C01,A0_Full_EMATv3,A1_Mean_Pooling,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,27182,3.3498433168205887e-07
+Correction_Unexposed_Sensitivity,37,C01,A0_Full_EMATv3,A1_Mean_Pooling,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,42,4.3365028010737314e-05
+Correction_Unexposed_Sensitivity,37,C01,A0_Full_EMATv3,A1_Mean_Pooling,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,123,-1.8783623606610903e-05
+Correction_Unexposed_Sensitivity,37,C01,A0_Full_EMATv3,A1_Mean_Pooling,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,2026,-0.0005614471487495784
+Correction_Unexposed_Sensitivity,37,C01,A0_Full_EMATv3,A1_Mean_Pooling,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,31415,2.8520926566537026e-06
+Correction_Unexposed_Sensitivity,37,C01,A0_Full_EMATv3,A1_Mean_Pooling,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,27182,-2.5928759183406122e-05
+Correction_Unexposed_Sensitivity,38,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,42,3.488612660905411e-07
+Correction_Unexposed_Sensitivity,38,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,123,-8.367993151590545e-07
+Correction_Unexposed_Sensitivity,38,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,2026,-2.706843290267366e-07
+Correction_Unexposed_Sensitivity,38,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,31415,-2.603558517788173e-07
+Correction_Unexposed_Sensitivity,38,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,27182,9.651506822897405e-08
+Correction_Unexposed_Sensitivity,39,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,42,-2.5013033266196166e-05
+Correction_Unexposed_Sensitivity,39,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,123,-1.9134201773712833e-05
+Correction_Unexposed_Sensitivity,39,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,2026,1.1746336379490213e-06
+Correction_Unexposed_Sensitivity,39,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,31415,-2.3905494823811546e-06
+Correction_Unexposed_Sensitivity,39,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,27182,3.4064716808099305e-06
+Correction_Unexposed_Sensitivity,40,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,42,-8.949308059545918e-08
+Correction_Unexposed_Sensitivity,40,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,123,-1.0439573559441484e-07
+Correction_Unexposed_Sensitivity,40,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,2026,-4.9033913576936034e-08
+Correction_Unexposed_Sensitivity,40,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,31415,1.4108151226537486e-07
+Correction_Unexposed_Sensitivity,40,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,27182,-4.4505134260529676e-07
+Correction_Unexposed_Sensitivity,41,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,42,2.593681854952665e-07
+Correction_Unexposed_Sensitivity,41,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,123,-9.411950507534286e-07
+Correction_Unexposed_Sensitivity,41,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,2026,-3.197182426036596e-07
+Correction_Unexposed_Sensitivity,41,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,31415,-1.1927433951354586e-07
+Correction_Unexposed_Sensitivity,41,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,27182,-3.485362743765055e-07
+Correction_Unexposed_Sensitivity,42,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,42,-0.0001733673665813845
+Correction_Unexposed_Sensitivity,42,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,123,8.320051344078269e-06
+Correction_Unexposed_Sensitivity,42,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,2026,3.576074729027344e-05
+Correction_Unexposed_Sensitivity,42,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,31415,7.967382301243397e-07
+Correction_Unexposed_Sensitivity,42,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,27182,2.9787569039042426e-05
+Correction_Unexposed_Sensitivity,43,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,42,-6.930613622652734e-07
+Correction_Unexposed_Sensitivity,43,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,123,9.309344538365274e-07
+Correction_Unexposed_Sensitivity,43,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,2026,4.339989306194163e-09
+Correction_Unexposed_Sensitivity,43,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,31415,1.6655355786822932e-06
+Correction_Unexposed_Sensitivity,43,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,27182,-3.8258699376956086e-07
+Correction_Unexposed_Sensitivity,44,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,42,-6.024555693200963e-05
+Correction_Unexposed_Sensitivity,44,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,123,3.222082900734488e-05
+Correction_Unexposed_Sensitivity,44,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,2026,1.7978788749243094e-05
+Correction_Unexposed_Sensitivity,44,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,31415,2.9429284112595516e-05
+Correction_Unexposed_Sensitivity,44,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,27182,-1.7138042349623683e-05
+Correction_Unexposed_Sensitivity,45,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,42,1.1233274114806741e-07
+Correction_Unexposed_Sensitivity,45,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,123,-5.211267413179799e-07
+Correction_Unexposed_Sensitivity,45,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,2026,3.886419219486074e-07
+Correction_Unexposed_Sensitivity,45,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,31415,-2.01529241623437e-06
+Correction_Unexposed_Sensitivity,45,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,27182,-2.5094764053399174e-06
+Correction_Unexposed_Sensitivity,46,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,42,-5.807286211171022e-07
+Correction_Unexposed_Sensitivity,46,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,123,4.098077125186001e-07
+Correction_Unexposed_Sensitivity,46,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,2026,3.929819112548863e-07
+Correction_Unexposed_Sensitivity,46,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,31415,-3.497568375520366e-07
+Correction_Unexposed_Sensitivity,46,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,27182,-2.892063399109443e-06
+Correction_Unexposed_Sensitivity,47,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,42,-0.0006417604102523824
+Correction_Unexposed_Sensitivity,47,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,123,5.086720650925432e-05
+Correction_Unexposed_Sensitivity,47,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,2026,0.00020540934559588983
+Correction_Unexposed_Sensitivity,47,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,31415,-0.00014455458086252586
+Correction_Unexposed_Sensitivity,47,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,27182,9.336149078264302e-05
+Correction_Unexposed_Sensitivity,48,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,42,-1.0419226283558145e-06
+Correction_Unexposed_Sensitivity,48,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,123,1.767733768995582e-06
+Correction_Unexposed_Sensitivity,48,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,2026,2.750243183329308e-07
+Correction_Unexposed_Sensitivity,48,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,31415,1.9258914304611104e-06
+Correction_Unexposed_Sensitivity,48,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,27182,-4.791020619985349e-07
+Correction_Unexposed_Sensitivity,49,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,42,-3.523252366581346e-05
+Correction_Unexposed_Sensitivity,49,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,123,5.1355030781057714e-05
+Correction_Unexposed_Sensitivity,49,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,2026,1.6804155111294072e-05
+Correction_Unexposed_Sensitivity,49,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,31415,3.181983359497667e-05
+Correction_Unexposed_Sensitivity,49,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,27182,-2.0544514030433614e-05
+Correction_Unexposed_Sensitivity,50,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,42,2.018258217435266e-07
+Correction_Unexposed_Sensitivity,50,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,123,-4.167310057235651e-07
+Correction_Unexposed_Sensitivity,50,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,2026,4.376758355255434e-07
+Correction_Unexposed_Sensitivity,50,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,31415,-2.156373928499745e-06
+Correction_Unexposed_Sensitivity,50,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,27182,-2.0644250627346204e-06
+Correction_Unexposed_Sensitivity,51,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,42,-8.400968066123687e-07
+Correction_Unexposed_Sensitivity,51,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,123,1.3510027632720287e-06
+Correction_Unexposed_Sensitivity,51,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,2026,7.127001538585459e-07
+Correction_Unexposed_Sensitivity,51,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,31415,-2.3048249803849076e-07
+Correction_Unexposed_Sensitivity,51,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,27182,-2.5435271247329376e-06
+Correction_Unexposed_Sensitivity,52,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,42,-0.0004683930436709979
+Correction_Unexposed_Sensitivity,52,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,123,4.254715516517605e-05
+Correction_Unexposed_Sensitivity,52,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,2026,0.0001696485983056164
+Correction_Unexposed_Sensitivity,52,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,31415,-0.0001453513190926502
+Correction_Unexposed_Sensitivity,52,C02,A0_Full_EMATv3,A2_No_Feature_Gate,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,27182,6.357392174360059e-05
+Correction_Unexposed_Sensitivity,53,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,42,-1.421089719363868e-07
+Correction_Unexposed_Sensitivity,53,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,123,-1.4408860915494318e-07
+Correction_Unexposed_Sensitivity,53,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,2026,-2.664077015079847e-07
+Correction_Unexposed_Sensitivity,53,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,31415,4.0770569179293626e-07
+Correction_Unexposed_Sensitivity,53,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,27182,-4.1454769622836286e-07
+Correction_Unexposed_Sensitivity,54,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,42,3.048578628631407e-06
+Correction_Unexposed_Sensitivity,54,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,123,-4.6802336508763864e-07
+Correction_Unexposed_Sensitivity,54,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,2026,4.573623121109302e-06
+Correction_Unexposed_Sensitivity,54,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,31415,2.3494623275985282e-06
+Correction_Unexposed_Sensitivity,54,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low,27182,-5.9217359725371316e-06
+Correction_Unexposed_Sensitivity,55,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,42,-7.233441574442082e-08
+Correction_Unexposed_Sensitivity,55,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,123,-4.2049434439087845e-08
+Correction_Unexposed_Sensitivity,55,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,2026,-7.823810235386502e-09
+Correction_Unexposed_Sensitivity,55,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,31415,2.462046110048834e-08
+Correction_Unexposed_Sensitivity,55,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,27182,1.920984123302222e-07
+Correction_Unexposed_Sensitivity,56,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,42,-2.144433876807526e-07
+Correction_Unexposed_Sensitivity,56,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,123,-1.8613804359413262e-07
+Correction_Unexposed_Sensitivity,56,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,2026,-2.74231511743377e-07
+Correction_Unexposed_Sensitivity,56,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,31415,4.323261528932467e-07
+Correction_Unexposed_Sensitivity,56,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,27182,-2.224492838981366e-07
+Correction_Unexposed_Sensitivity,57,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,42,-2.5681530167998194e-05
+Correction_Unexposed_Sensitivity,57,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,123,5.802749552332972e-06
+Correction_Unexposed_Sensitivity,57,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,2026,-4.6479198803734475e-05
+Correction_Unexposed_Sensitivity,57,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,31415,-3.090576293133141e-06
+Correction_Unexposed_Sensitivity,57,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low,27182,3.938684000946897e-05
+Correction_Unexposed_Sensitivity,58,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,42,-1.157320608760219e-06
+Correction_Unexposed_Sensitivity,58,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,123,-2.1774143805679074e-06
+Correction_Unexposed_Sensitivity,58,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,2026,-1.52228986394104e-06
+Correction_Unexposed_Sensitivity,58,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,31415,1.929654263946041e-07
+Correction_Unexposed_Sensitivity,58,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,27182,-1.645271847660907e-07
+Correction_Unexposed_Sensitivity,59,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,42,-2.3942227616731773e-05
+Correction_Unexposed_Sensitivity,59,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,123,-4.6486321808489675e-05
+Correction_Unexposed_Sensitivity,59,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,2026,-1.8843096972491827e-05
+Correction_Unexposed_Sensitivity,59,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,31415,-7.688127732358163e-08
+Correction_Unexposed_Sensitivity,59,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low,27182,-4.059253017687364e-06
+Correction_Unexposed_Sensitivity,60,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,42,-3.943802175045994e-07
+Correction_Unexposed_Sensitivity,60,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,123,-1.0962291877541919e-06
+Correction_Unexposed_Sensitivity,60,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,2026,2.783025943011037e-07
+Correction_Unexposed_Sensitivity,60,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,31415,-5.2431611893202014e-08
+Correction_Unexposed_Sensitivity,60,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,27182,-5.8875076354490826e-08
+Correction_Unexposed_Sensitivity,61,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,42,-1.5517008262647322e-06
+Correction_Unexposed_Sensitivity,61,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,123,-3.273643568322144e-06
+Correction_Unexposed_Sensitivity,61,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,2026,-1.243987269639978e-06
+Correction_Unexposed_Sensitivity,61,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,31415,1.405338145015855e-07
+Correction_Unexposed_Sensitivity,61,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,27182,-2.2340226112057927e-07
+Correction_Unexposed_Sensitivity,62,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,42,-0.00012753269534142119
+Correction_Unexposed_Sensitivity,62,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,123,-2.086632368106917e-05
+Correction_Unexposed_Sensitivity,62,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,2026,-0.00018017309961154958
+Correction_Unexposed_Sensitivity,62,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,31415,-6.469841931183891e-06
+Correction_Unexposed_Sensitivity,62,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low,27182,9.421229149471637e-05
+Correction_Unexposed_Sensitivity,63,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,42,-1.0152116368238322e-06
+Correction_Unexposed_Sensitivity,63,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,123,-2.0333257714129642e-06
+Correction_Unexposed_Sensitivity,63,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,2026,-1.2558821624330553e-06
+Correction_Unexposed_Sensitivity,63,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,31415,-2.1474026539833216e-07
+Correction_Unexposed_Sensitivity,63,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,27182,2.5002051146227216e-07
+Correction_Unexposed_Sensitivity,64,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,42,-2.699080624536318e-05
+Correction_Unexposed_Sensitivity,64,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,123,-4.6018298443402036e-05
+Correction_Unexposed_Sensitivity,64,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,2026,-2.341672009360113e-05
+Correction_Unexposed_Sensitivity,64,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,31415,-2.42634360492211e-06
+Correction_Unexposed_Sensitivity,64,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium,27182,1.8624829548497673e-06
+Correction_Unexposed_Sensitivity,65,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,42,-3.220458017601786e-07
+Correction_Unexposed_Sensitivity,65,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,123,-1.054179753315104e-06
+Correction_Unexposed_Sensitivity,65,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,2026,2.8612640453649014e-07
+Correction_Unexposed_Sensitivity,65,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,31415,-7.705207299369035e-08
+Correction_Unexposed_Sensitivity,65,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,27182,-2.5097348868471304e-07
+Correction_Unexposed_Sensitivity,66,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,42,-1.3372574385839797e-06
+Correction_Unexposed_Sensitivity,66,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,123,-3.0875055247280115e-06
+Correction_Unexposed_Sensitivity,66,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,2026,-9.69755757896601e-07
+Correction_Unexposed_Sensitivity,66,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,31415,-2.917923383916612e-07
+Correction_Unexposed_Sensitivity,66,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,27182,-9.529772224426753e-10
+Correction_Unexposed_Sensitivity,67,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,42,-0.00010185116517342298
+Correction_Unexposed_Sensitivity,67,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,123,-2.6669073233402142e-05
+Correction_Unexposed_Sensitivity,67,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,2026,-0.0001336939008078151
+Correction_Unexposed_Sensitivity,67,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,31415,-3.37926563805075e-06
+Correction_Unexposed_Sensitivity,67,C03,A0_Full_EMATv3,A3_Ordinary_MSE,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium,27182,5.48254514852474e-05

@@ -1,0 +1,5 @@
+Diagnostic,Records,Completeness_Flags,Flag_Rate_Pct
+Primary_64step,18000,135,0.75
+Targeted_128step,135,29,21.48148148148148
+Full_Model,600,559,93.16666666666667
+Head_Only,600,79,13.166666666666666
