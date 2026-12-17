@@ -1,0 +1,24 @@
+# EMAT-v3 NSE-20 Research Dependencies
+#
+# NumPy and Pandas versions are from the frozen
+# Notebook R experimental environment records.
+#
+# Other package versions were not established from
+# the available environment records.
+#
+# PyTorch must be installed separately according to
+# the hardware and recorded CUDA configuration.
+# Original recorded GPU build: 2.14.1+cu130
+#
+# Google Colab runtime components are not included
+# as ordinary standalone Python dependencies.
+
+numpy==2.4.6
+pandas==2.2.3
+matplotlib
+scipy
+scikit-learn
+statsmodels
+requests
+yfinance
+ipython
