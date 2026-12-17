@@ -1,0 +1,5 @@
+Configuration,Trainable_Parameter_Tensors,Gradient_Connected_Tensors,Finite_Gradients,Optimizer_Step_Performed,Parameters_Unchanged,Verification
+A0_Full_EMATv3,35,35,True,False,True,Passed
+A1_Mean_Pooling,35,35,True,False,True,Passed
+A2_No_Feature_Gate,33,33,True,False,True,Passed
+A3_Ordinary_MSE,35,35,True,False,True,Passed

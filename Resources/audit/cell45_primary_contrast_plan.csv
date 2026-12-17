@@ -1,0 +1,24 @@
+Contrast_ID,Model,Reference,Purpose,Metric,Estimand,Family,Priority
+C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,MSE,Model minus reference,F1_Pooled_Loss,Primary
+C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,MAE,Model minus reference,F1_Pooled_Loss,Primary
+C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,Forecast_SD,Model minus reference,F2_Architectural_Diagnostics,Primary
+C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,RES,Model minus reference,F2_Architectural_Diagnostics,Primary
+C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,MCB,Model minus reference,F2_Architectural_Diagnostics,Primary
+C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,Mean_Bias_Component,Model minus reference,F2_Architectural_Diagnostics,Primary
+C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,Scaling_Miscalibration_Component,Model minus reference,F2_Architectural_Diagnostics,Primary
+C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,MSE,Model minus reference,F1_Pooled_Loss,Primary
+C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,MAE,Model minus reference,F1_Pooled_Loss,Primary
+C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,Forecast_SD,Model minus reference,F2_Architectural_Diagnostics,Primary
+C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,RES,Model minus reference,F2_Architectural_Diagnostics,Primary
+C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,MCB,Model minus reference,F2_Architectural_Diagnostics,Primary
+C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,Mean_Bias_Component,Model minus reference,F2_Architectural_Diagnostics,Primary
+C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,Scaling_Miscalibration_Component,Model minus reference,F2_Architectural_Diagnostics,Primary
+C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,MSE,Model minus reference,F1_Pooled_Loss,Primary
+C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,MAE,Model minus reference,F1_Pooled_Loss,Primary
+C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,Forecast_SD,Model minus reference,F2_Architectural_Diagnostics,Primary
+C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,RES,Model minus reference,F2_Architectural_Diagnostics,Primary
+C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,MCB,Model minus reference,F2_Architectural_Diagnostics,Primary
+C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,Mean_Bias_Component,Model minus reference,F2_Architectural_Diagnostics,Primary
+C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,Scaling_Miscalibration_Component,Model minus reference,F2_Architectural_Diagnostics,Primary
+C04,A0_Full_EMATv3,Training_Ticker_Mean,Relative forecasting skill,MSE,Model minus reference,F1_Pooled_Loss,Primary
+C04,A0_Full_EMATv3,Training_Ticker_Mean,Relative forecasting skill,MAE,Model minus reference,F1_Pooled_Loss,Primary

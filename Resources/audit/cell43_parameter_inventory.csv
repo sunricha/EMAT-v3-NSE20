@@ -1,0 +1,139 @@
+Configuration,Parameter,Shape,Elements,Requires_Grad
+A0_Full_EMATv3,positional_embedding,"(1, 20, 64)",1280,True
+A0_Full_EMATv3,feature_gate.weight,"(16, 16)",256,True
+A0_Full_EMATv3,feature_gate.bias,"(16,)",16,True
+A0_Full_EMATv3,input_projection.weight,"(64, 16)",1024,True
+A0_Full_EMATv3,input_projection.bias,"(64,)",64,True
+A0_Full_EMATv3,encoder.layers.0.self_attn.in_proj_weight,"(192, 64)",12288,True
+A0_Full_EMATv3,encoder.layers.0.self_attn.in_proj_bias,"(192,)",192,True
+A0_Full_EMATv3,encoder.layers.0.self_attn.out_proj.weight,"(64, 64)",4096,True
+A0_Full_EMATv3,encoder.layers.0.self_attn.out_proj.bias,"(64,)",64,True
+A0_Full_EMATv3,encoder.layers.0.linear1.weight,"(128, 64)",8192,True
+A0_Full_EMATv3,encoder.layers.0.linear1.bias,"(128,)",128,True
+A0_Full_EMATv3,encoder.layers.0.linear2.weight,"(64, 128)",8192,True
+A0_Full_EMATv3,encoder.layers.0.linear2.bias,"(64,)",64,True
+A0_Full_EMATv3,encoder.layers.0.norm1.weight,"(64,)",64,True
+A0_Full_EMATv3,encoder.layers.0.norm1.bias,"(64,)",64,True
+A0_Full_EMATv3,encoder.layers.0.norm2.weight,"(64,)",64,True
+A0_Full_EMATv3,encoder.layers.0.norm2.bias,"(64,)",64,True
+A0_Full_EMATv3,encoder.layers.1.self_attn.in_proj_weight,"(192, 64)",12288,True
+A0_Full_EMATv3,encoder.layers.1.self_attn.in_proj_bias,"(192,)",192,True
+A0_Full_EMATv3,encoder.layers.1.self_attn.out_proj.weight,"(64, 64)",4096,True
+A0_Full_EMATv3,encoder.layers.1.self_attn.out_proj.bias,"(64,)",64,True
+A0_Full_EMATv3,encoder.layers.1.linear1.weight,"(128, 64)",8192,True
+A0_Full_EMATv3,encoder.layers.1.linear1.bias,"(128,)",128,True
+A0_Full_EMATv3,encoder.layers.1.linear2.weight,"(64, 128)",8192,True
+A0_Full_EMATv3,encoder.layers.1.linear2.bias,"(64,)",64,True
+A0_Full_EMATv3,encoder.layers.1.norm1.weight,"(64,)",64,True
+A0_Full_EMATv3,encoder.layers.1.norm1.bias,"(64,)",64,True
+A0_Full_EMATv3,encoder.layers.1.norm2.weight,"(64,)",64,True
+A0_Full_EMATv3,encoder.layers.1.norm2.bias,"(64,)",64,True
+A0_Full_EMATv3,regression_head.0.weight,"(64,)",64,True
+A0_Full_EMATv3,regression_head.0.bias,"(64,)",64,True
+A0_Full_EMATv3,regression_head.1.weight,"(64, 64)",4096,True
+A0_Full_EMATv3,regression_head.1.bias,"(64,)",64,True
+A0_Full_EMATv3,regression_head.4.weight,"(1, 64)",64,True
+A0_Full_EMATv3,regression_head.4.bias,"(1,)",1,True
+A1_Mean_Pooling,positional_embedding,"(1, 20, 64)",1280,True
+A1_Mean_Pooling,feature_gate.weight,"(16, 16)",256,True
+A1_Mean_Pooling,feature_gate.bias,"(16,)",16,True
+A1_Mean_Pooling,input_projection.weight,"(64, 16)",1024,True
+A1_Mean_Pooling,input_projection.bias,"(64,)",64,True
+A1_Mean_Pooling,encoder.layers.0.self_attn.in_proj_weight,"(192, 64)",12288,True
+A1_Mean_Pooling,encoder.layers.0.self_attn.in_proj_bias,"(192,)",192,True
+A1_Mean_Pooling,encoder.layers.0.self_attn.out_proj.weight,"(64, 64)",4096,True
+A1_Mean_Pooling,encoder.layers.0.self_attn.out_proj.bias,"(64,)",64,True
+A1_Mean_Pooling,encoder.layers.0.linear1.weight,"(128, 64)",8192,True
+A1_Mean_Pooling,encoder.layers.0.linear1.bias,"(128,)",128,True
+A1_Mean_Pooling,encoder.layers.0.linear2.weight,"(64, 128)",8192,True
+A1_Mean_Pooling,encoder.layers.0.linear2.bias,"(64,)",64,True
+A1_Mean_Pooling,encoder.layers.0.norm1.weight,"(64,)",64,True
+A1_Mean_Pooling,encoder.layers.0.norm1.bias,"(64,)",64,True
+A1_Mean_Pooling,encoder.layers.0.norm2.weight,"(64,)",64,True
+A1_Mean_Pooling,encoder.layers.0.norm2.bias,"(64,)",64,True
+A1_Mean_Pooling,encoder.layers.1.self_attn.in_proj_weight,"(192, 64)",12288,True
+A1_Mean_Pooling,encoder.layers.1.self_attn.in_proj_bias,"(192,)",192,True
+A1_Mean_Pooling,encoder.layers.1.self_attn.out_proj.weight,"(64, 64)",4096,True
+A1_Mean_Pooling,encoder.layers.1.self_attn.out_proj.bias,"(64,)",64,True
+A1_Mean_Pooling,encoder.layers.1.linear1.weight,"(128, 64)",8192,True
+A1_Mean_Pooling,encoder.layers.1.linear1.bias,"(128,)",128,True
+A1_Mean_Pooling,encoder.layers.1.linear2.weight,"(64, 128)",8192,True
+A1_Mean_Pooling,encoder.layers.1.linear2.bias,"(64,)",64,True
+A1_Mean_Pooling,encoder.layers.1.norm1.weight,"(64,)",64,True
+A1_Mean_Pooling,encoder.layers.1.norm1.bias,"(64,)",64,True
+A1_Mean_Pooling,encoder.layers.1.norm2.weight,"(64,)",64,True
+A1_Mean_Pooling,encoder.layers.1.norm2.bias,"(64,)",64,True
+A1_Mean_Pooling,regression_head.0.weight,"(64,)",64,True
+A1_Mean_Pooling,regression_head.0.bias,"(64,)",64,True
+A1_Mean_Pooling,regression_head.1.weight,"(64, 64)",4096,True
+A1_Mean_Pooling,regression_head.1.bias,"(64,)",64,True
+A1_Mean_Pooling,regression_head.4.weight,"(1, 64)",64,True
+A1_Mean_Pooling,regression_head.4.bias,"(1,)",1,True
+A2_No_Feature_Gate,positional_embedding,"(1, 20, 64)",1280,True
+A2_No_Feature_Gate,input_projection.weight,"(64, 16)",1024,True
+A2_No_Feature_Gate,input_projection.bias,"(64,)",64,True
+A2_No_Feature_Gate,encoder.layers.0.self_attn.in_proj_weight,"(192, 64)",12288,True
+A2_No_Feature_Gate,encoder.layers.0.self_attn.in_proj_bias,"(192,)",192,True
+A2_No_Feature_Gate,encoder.layers.0.self_attn.out_proj.weight,"(64, 64)",4096,True
+A2_No_Feature_Gate,encoder.layers.0.self_attn.out_proj.bias,"(64,)",64,True
+A2_No_Feature_Gate,encoder.layers.0.linear1.weight,"(128, 64)",8192,True
+A2_No_Feature_Gate,encoder.layers.0.linear1.bias,"(128,)",128,True
+A2_No_Feature_Gate,encoder.layers.0.linear2.weight,"(64, 128)",8192,True
+A2_No_Feature_Gate,encoder.layers.0.linear2.bias,"(64,)",64,True
+A2_No_Feature_Gate,encoder.layers.0.norm1.weight,"(64,)",64,True
+A2_No_Feature_Gate,encoder.layers.0.norm1.bias,"(64,)",64,True
+A2_No_Feature_Gate,encoder.layers.0.norm2.weight,"(64,)",64,True
+A2_No_Feature_Gate,encoder.layers.0.norm2.bias,"(64,)",64,True
+A2_No_Feature_Gate,encoder.layers.1.self_attn.in_proj_weight,"(192, 64)",12288,True
+A2_No_Feature_Gate,encoder.layers.1.self_attn.in_proj_bias,"(192,)",192,True
+A2_No_Feature_Gate,encoder.layers.1.self_attn.out_proj.weight,"(64, 64)",4096,True
+A2_No_Feature_Gate,encoder.layers.1.self_attn.out_proj.bias,"(64,)",64,True
+A2_No_Feature_Gate,encoder.layers.1.linear1.weight,"(128, 64)",8192,True
+A2_No_Feature_Gate,encoder.layers.1.linear1.bias,"(128,)",128,True
+A2_No_Feature_Gate,encoder.layers.1.linear2.weight,"(64, 128)",8192,True
+A2_No_Feature_Gate,encoder.layers.1.linear2.bias,"(64,)",64,True
+A2_No_Feature_Gate,encoder.layers.1.norm1.weight,"(64,)",64,True
+A2_No_Feature_Gate,encoder.layers.1.norm1.bias,"(64,)",64,True
+A2_No_Feature_Gate,encoder.layers.1.norm2.weight,"(64,)",64,True
+A2_No_Feature_Gate,encoder.layers.1.norm2.bias,"(64,)",64,True
+A2_No_Feature_Gate,regression_head.0.weight,"(64,)",64,True
+A2_No_Feature_Gate,regression_head.0.bias,"(64,)",64,True
+A2_No_Feature_Gate,regression_head.1.weight,"(64, 64)",4096,True
+A2_No_Feature_Gate,regression_head.1.bias,"(64,)",64,True
+A2_No_Feature_Gate,regression_head.4.weight,"(1, 64)",64,True
+A2_No_Feature_Gate,regression_head.4.bias,"(1,)",1,True
+A3_Ordinary_MSE,positional_embedding,"(1, 20, 64)",1280,True
+A3_Ordinary_MSE,feature_gate.weight,"(16, 16)",256,True
+A3_Ordinary_MSE,feature_gate.bias,"(16,)",16,True
+A3_Ordinary_MSE,input_projection.weight,"(64, 16)",1024,True
+A3_Ordinary_MSE,input_projection.bias,"(64,)",64,True
+A3_Ordinary_MSE,encoder.layers.0.self_attn.in_proj_weight,"(192, 64)",12288,True
+A3_Ordinary_MSE,encoder.layers.0.self_attn.in_proj_bias,"(192,)",192,True
+A3_Ordinary_MSE,encoder.layers.0.self_attn.out_proj.weight,"(64, 64)",4096,True
+A3_Ordinary_MSE,encoder.layers.0.self_attn.out_proj.bias,"(64,)",64,True
+A3_Ordinary_MSE,encoder.layers.0.linear1.weight,"(128, 64)",8192,True
+A3_Ordinary_MSE,encoder.layers.0.linear1.bias,"(128,)",128,True
+A3_Ordinary_MSE,encoder.layers.0.linear2.weight,"(64, 128)",8192,True
+A3_Ordinary_MSE,encoder.layers.0.linear2.bias,"(64,)",64,True
+A3_Ordinary_MSE,encoder.layers.0.norm1.weight,"(64,)",64,True
+A3_Ordinary_MSE,encoder.layers.0.norm1.bias,"(64,)",64,True
+A3_Ordinary_MSE,encoder.layers.0.norm2.weight,"(64,)",64,True
+A3_Ordinary_MSE,encoder.layers.0.norm2.bias,"(64,)",64,True
+A3_Ordinary_MSE,encoder.layers.1.self_attn.in_proj_weight,"(192, 64)",12288,True
+A3_Ordinary_MSE,encoder.layers.1.self_attn.in_proj_bias,"(192,)",192,True
+A3_Ordinary_MSE,encoder.layers.1.self_attn.out_proj.weight,"(64, 64)",4096,True
+A3_Ordinary_MSE,encoder.layers.1.self_attn.out_proj.bias,"(64,)",64,True
+A3_Ordinary_MSE,encoder.layers.1.linear1.weight,"(128, 64)",8192,True
+A3_Ordinary_MSE,encoder.layers.1.linear1.bias,"(128,)",128,True
+A3_Ordinary_MSE,encoder.layers.1.linear2.weight,"(64, 128)",8192,True
+A3_Ordinary_MSE,encoder.layers.1.linear2.bias,"(64,)",64,True
+A3_Ordinary_MSE,encoder.layers.1.norm1.weight,"(64,)",64,True
+A3_Ordinary_MSE,encoder.layers.1.norm1.bias,"(64,)",64,True
+A3_Ordinary_MSE,encoder.layers.1.norm2.weight,"(64,)",64,True
+A3_Ordinary_MSE,encoder.layers.1.norm2.bias,"(64,)",64,True
+A3_Ordinary_MSE,regression_head.0.weight,"(64,)",64,True
+A3_Ordinary_MSE,regression_head.0.bias,"(64,)",64,True
+A3_Ordinary_MSE,regression_head.1.weight,"(64, 64)",4096,True
+A3_Ordinary_MSE,regression_head.1.bias,"(64,)",64,True
+A3_Ordinary_MSE,regression_head.4.weight,"(1, 64)",64,True
+A3_Ordinary_MSE,regression_head.4.bias,"(1,)",1,True

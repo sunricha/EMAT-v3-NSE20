@@ -1,0 +1,10 @@
+Metric,Runs_Checked,Finite_Pairs,Maximum_Absolute_Difference,Previous_Diagnostics_Reproduced
+MSE,20,20,0,True
+RMSE,20,20,0,True
+MAE,20,20,0,True
+True_SD,20,20,0,True
+Forecast_SD,20,20,0,True
+SD_Ratio_Pct,20,20,0,True
+DA,20,20,0,True
+Mean_Bias,20,20,0,True
+Correlation,20,20,0,True

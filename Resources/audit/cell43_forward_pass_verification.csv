@@ -1,0 +1,5 @@
+Configuration,Input_Shape,Encoder_Shape,Pooling_Shape,Output_Shape,Finite_Outputs,Repeated_Eval_Identical,Verification
+A0_Full_EMATv3,"(8, 20, 16)","(8, 20, 64)","(8, 64)","(8,)",True,True,Passed
+A1_Mean_Pooling,"(8, 20, 16)","(8, 20, 64)","(8, 64)","(8,)",True,True,Passed
+A2_No_Feature_Gate,"(8, 20, 16)","(8, 20, 64)","(8, 64)","(8,)",True,True,Passed
+A3_Ordinary_MSE,"(8, 20, 16)","(8, 20, 64)","(8, 64)","(8,)",True,True,Passed

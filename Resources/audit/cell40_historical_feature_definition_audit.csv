@@ -1,0 +1,17 @@
+Feature,Compared_Observations,Missing_Pattern_Matched,Maximum_Absolute_Difference,Compatible_Observations,Compatibility_Pct,Verification
+Open,49140,True,0,49140,100,Passed
+High,49140,True,0,49140,100,Passed
+Low,49140,True,0,49140,100,Passed
+Close,49140,True,0,49140,100,Passed
+Adj_Close,49140,True,0,49140,100,Passed
+Volume_Log,49140,True,0,49140,100,Passed
+Log_Return,49140,True,1.8188575645616822e-15,49140,100,Passed
+HL_Range,49140,True,0,49140,100,Passed
+OC_Return,49140,True,0,49140,100,Passed
+Volume_Log_Change,49140,True,0,49140,100,Passed
+MA_5,49140,True,5.6843418860808015e-14,49140,100,Passed
+MA_10,49140,True,5.6843418860808015e-14,49140,100,Passed
+Volatility_5,49140,True,4.2021507801193181e-15,49140,100,Passed
+Volatility_10,49140,True,9.9486391347269887e-16,49140,100,Passed
+Momentum_5,49140,True,0,49140,100,Passed
+Momentum_10,49140,True,0,49140,100,Passed

@@ -1,0 +1,13 @@
+Population,Block_Length,Family,Prespecified_Family_Size,Estimable_Tests,Nonestimable_Tests,Raw_Rejections_005,Holm_Rejections_005,Complete_Family_Preserved
+Correction_Unexposed_Sensitivity,10,F5_Pooled_Joint_Calibration,20,20,0,7,1,True
+Correction_Unexposed_Sensitivity,10,F6_Conditional_Joint_Calibration,60,60,0,25,0,True
+Correction_Unexposed_Sensitivity,20,F5_Pooled_Joint_Calibration,20,20,0,8,1,True
+Correction_Unexposed_Sensitivity,20,F6_Conditional_Joint_Calibration,60,60,0,27,0,True
+Correction_Unexposed_Sensitivity,40,F5_Pooled_Joint_Calibration,20,20,0,7,2,True
+Correction_Unexposed_Sensitivity,40,F6_Conditional_Joint_Calibration,60,60,0,26,0,True
+Primary_Full_Corrected_Test,10,F5_Pooled_Joint_Calibration,20,20,0,6,1,True
+Primary_Full_Corrected_Test,10,F6_Conditional_Joint_Calibration,60,60,0,14,0,True
+Primary_Full_Corrected_Test,20,F5_Pooled_Joint_Calibration,20,20,0,6,1,True
+Primary_Full_Corrected_Test,20,F6_Conditional_Joint_Calibration,60,60,0,20,0,True
+Primary_Full_Corrected_Test,40,F5_Pooled_Joint_Calibration,20,20,0,6,3,True
+Primary_Full_Corrected_Test,40,F6_Conditional_Joint_Calibration,60,60,0,23,1,True

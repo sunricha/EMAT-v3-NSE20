@@ -1,0 +1,7 @@
+Population,Analysis_Cohort,Family_Size,Estimable_Tests,Raw_Rejections,Holm_Rejections
+Correction_Unexposed_Sensitivity,Additional_Two_Seeds,8,8,3,1
+Correction_Unexposed_Sensitivity,Expanded_Five_Seeds_Exploratory,8,8,4,2
+Correction_Unexposed_Sensitivity,Original_Three_Seeds,8,8,4,1
+Primary_Full_Corrected_Test,Additional_Two_Seeds,8,8,1,1
+Primary_Full_Corrected_Test,Expanded_Five_Seeds_Exploratory,8,8,4,1
+Primary_Full_Corrected_Test,Original_Three_Seeds,8,8,3,2

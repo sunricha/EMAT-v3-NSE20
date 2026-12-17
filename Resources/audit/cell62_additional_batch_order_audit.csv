@@ -1,0 +1,7 @@
+Seed,Epoch,Observations,Order_SHA256,Complete_Permutation,Reproducible,CPU_Generator
+31415,1,34000,be5dd844fa1d46c32a554e6e3a6424d314614f86a2804c27078f9a53efad8de5,True,True,True
+31415,2,34000,13b6198ae58f2d248fa9a0e57fbc5e55ad3d451f452ec13a0a3a2b73f0ec079c,True,True,True
+31415,50,34000,8667e92a937dd221f1ab517804108cbef4a670227bba19d6c15318c681907bce,True,True,True
+27182,1,34000,821575b1b7a0a97281a83a5b18d8bde493bc58bead4a1eb77167d7352c73d02e,True,True,True
+27182,2,34000,e7ca78a7f9a582ec1beb7a82762b151d7f9ce83abd6a971ded227922afbb5c6b,True,True,True
+27182,50,34000,2bac82b2f5c983818105a726abe363cdfacd72e102ee7ce34c8c05abad81edde,True,True,True

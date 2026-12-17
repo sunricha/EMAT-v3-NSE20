@@ -1,0 +1,13 @@
+Split,Benchmark,Observations,Observation_Alignment_Verified,Finite_Values_Verified,Training_Mean_Verified,Frozen_Benchmark_Reused,Forecast_Performance_Evaluated
+Train,Zero_Return,34000,True,True,False,True,False
+Train,Training_Global_Mean,34000,True,True,True,True,False
+Train,Training_Ticker_Mean,34000,True,True,True,True,False
+Train,Previous_Return_Information_Matched,34000,True,True,False,True,False
+Validation,Zero_Return,4900,True,True,False,True,False
+Validation,Training_Global_Mean,4900,True,True,True,True,False
+Validation,Training_Ticker_Mean,4900,True,True,True,True,False
+Validation,Previous_Return_Information_Matched,4900,True,True,False,True,False
+Test,Zero_Return,9820,True,True,False,True,False
+Test,Training_Global_Mean,9820,True,True,True,True,False
+Test,Training_Ticker_Mean,9820,True,True,True,True,False
+Test,Previous_Return_Information_Matched,9820,True,True,False,True,False

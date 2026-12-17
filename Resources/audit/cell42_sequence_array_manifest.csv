@@ -1,0 +1,10 @@
+Split,Array,Shape,Dtype,Relative_Path,SHA256,Size_MB,Roundtrip_Verified
+Train,X,"(34000, 20, 16)",float32,stage4_data/sequences/cell42_train_X.npy,1397fe356b6e05538ff97038912fcba4766be94bc469cd2d36660d27b421352e,41.5040283203125,True
+Train,y,"(34000,)",float32,stage4_data/sequences/cell42_train_y.npy,26da6dd68a9feb04e192682bcad4302b03caafc00a93fa36f5e11d8266830329,0.12982177734375,True
+Train,y_reference,"(34000,)",float64,stage4_data/sequences/cell42_train_y_reference.npy,1da4e04cb5cf48412f05d95ec053636d9b36df57506e67a10017cb521f35c241,0.259521484375,True
+Validation,X,"(4900, 20, 16)",float32,stage4_data/sequences/cell42_validation_X.npy,dfa4af7bcb5b952ac160fee2c57f6285832a90ad48ca88fce37a5380f568181e,5.9815673828125,True
+Validation,y,"(4900,)",float32,stage4_data/sequences/cell42_validation_y.npy,59cda14c3c174ec9b71c9b64fb0480114c1d57f3fa54eefcfab1429e79cc6806,0.0188140869140625,True
+Validation,y_reference,"(4900,)",float64,stage4_data/sequences/cell42_validation_y_reference.npy,68937714df3f5e3316a9d95804bb75fab66c1a44e30fa30e2c4d923c2e74b8b4,0.037506103515625,True
+Test,X,"(9820, 20, 16)",float32,stage4_data/sequences/cell42_test_X.npy,028ae285687f1f4cde89a9cb40088b323968956811d96fc169eb8b1e8bbd4e6d,11.9874267578125,True
+Test,y,"(9820,)",float32,stage4_data/sequences/cell42_test_y.npy,69e529a6cb7eefb726ccd91aa2e5a1d3ebc09f8df004a3e1067443346374e104,0.0375823974609375,True
+Test,y_reference,"(9820,)",float64,stage4_data/sequences/cell42_test_y_reference.npy,207d0c914e9b12d240723bfd65f3b99d6643e5b62c6a7e9b81e1123d87f5477b,0.075042724609375,True

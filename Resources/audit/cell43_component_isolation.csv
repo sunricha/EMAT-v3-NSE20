@@ -1,0 +1,6 @@
+Comparison,Check,Passed
+A0 versus A3,Identical architecture and initial predictions,True
+A0 versus A1,Identical encoder outputs,True
+A0 versus A1,Intended pooling operations verified,True
+A0 versus A2,Feature gate parameters removed only,True
+All configurations,Shared parameter initialization identical,True

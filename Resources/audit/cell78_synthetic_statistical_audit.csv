@@ -1,0 +1,21 @@
+Check,Passed
+Reproducible date-block sampling,True
+Non-circular contiguous block structure,True
+Bootstrap date sample size,True
+Sufficient-statistic metric reproduction,True
+Bootstrap moment and explicit-row agreement,True
+Conditional bootstrap recomputation,True
+Unbalanced sensitivity panel handling,True
+Constant forecast slope undefined,True
+Mean paired seed-specific estimand,True
+Direct regime interaction estimand,True
+Percentile interval and centered p-value,True
+Invalid bootstrap support policy,True
+Holm multiple-testing correction,True
+Holm family preservation,True
+HAC standard-error reconstruction,True
+HAC lag-five implementation,True
+Joint calibration null verification,True
+Singular joint covariance policy,True
+Sparse regime support detection,True
+Bootstrap MSE decomposition identity,True

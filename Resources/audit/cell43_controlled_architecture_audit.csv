@@ -1,0 +1,5 @@
+Configuration,Feature_Gate,Pooling,Training_Loss,Trainable_Parameters,Expected_Parameters,Removed_Parameter_Tensors,Shared_Initialization_Verified,Verification
+A0_Full_EMATv3,True,last,Magnitude_Weighted_MSE,73937,73937,0,True,Passed
+A1_Mean_Pooling,True,mean,Magnitude_Weighted_MSE,73937,73937,0,True,Passed
+A2_No_Feature_Gate,False,last,Magnitude_Weighted_MSE,73665,73665,2,True,Passed
+A3_Ordinary_MSE,True,last,Ordinary_MSE,73937,73937,0,True,Passed

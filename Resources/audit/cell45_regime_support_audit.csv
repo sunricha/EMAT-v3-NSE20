@@ -1,0 +1,10 @@
+Split,Regime,Observations,Stocks,Trading_Dates,Share_Pct,Inference_Eligible,Coverage_Caution
+Train,Low,11334,20,1545,33.335294117647059,True,Standard coverage
+Train,Medium,11333,20,1648,33.332352941176474,True,Standard coverage
+Train,High,11333,20,1666,33.332352941176474,True,Standard coverage
+Validation,Low,3825,20,245,78.061224489795919,True,Standard coverage
+Validation,Medium,886,19,235,18.081632653061224,True,Standard coverage
+Validation,High,189,7,131,3.8571428571428572,True,Limited representation
+Test,Low,5059,20,490,51.5173116089613,True,Standard coverage
+Test,Medium,3216,20,488,32.749490835030549,True,Standard coverage
+Test,High,1545,19,387,15.733197556008147,True,Standard coverage

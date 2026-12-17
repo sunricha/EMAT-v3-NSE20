@@ -1,0 +1,5 @@
+Configuration,Device,Batch_Size,Training_Forward_Reproducible,Loss_Reproducible,Gradients_Reproducible,Evaluation_Reproducible,Parameters_Unchanged,Optimizer_Steps,Verification
+A0_Full_EMATv3,Tesla T4,64,True,True,True,True,True,0,Passed
+A1_Mean_Pooling,Tesla T4,64,True,True,True,True,True,0,Passed
+A2_No_Feature_Gate,Tesla T4,64,True,True,True,True,True,0,Passed
+A3_Ordinary_MSE,Tesla T4,64,True,True,True,True,True,0,Passed

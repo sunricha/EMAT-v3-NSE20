@@ -1,0 +1,5 @@
+Configuration,Parameters,State_Entries,Feature_Gate,Pooling,Verified
+A0_Full_EMATv3,73937,35,True,last,True
+A1_Mean_Pooling,73937,35,True,mean,True
+A2_No_Feature_Gate,73665,33,False,last,True
+A3_Ordinary_MSE,73937,35,True,last,True

@@ -1,0 +1,13 @@
+Gate_ID,Requirement,Passed
+G401,Historical investigation accepted,True
+G402,Original NSE-20 scope verified,True
+G403,Corrected date and target alignment verified,True
+G404,Volume anomaly handling frozen,True
+G405,Corrected features and train-only scaler verified,True
+G406,Corrected sequence populations verified,True
+G407,Corrected training regime thresholds frozen,True
+G408,Matched architecture implementations verified,True
+G409,Initialization and reproducibility checks passed,True
+G410,Training hyperparameters and stopping rules frozen,True
+G411,Controlled evaluation and inference protocol frozen,True
+G412,GPU training runtime verified,True

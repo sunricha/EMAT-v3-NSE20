@@ -1,0 +1,18 @@
+Gate_ID,Requirement,Status
+G01,Controlled training completion,PASSED
+G02,Complete validation panel verification,PASSED
+G03,Validation calibration decomposition,PASSED
+G04,Frozen protocol resource integrity,PASSED
+G05,Complete matched checkpoint file identities,PASSED
+G06,Frozen sequence array file integrity,PASSED
+G07,Sequence and target alignment,PASSED
+G08,Chronological split boundaries,PASSED
+G09,Original NSE-20 population preservation,PASSED
+G10,Training-derived volatility-regime labels,PASSED
+G11,Frozen benchmark alignment,PASSED
+G12,Separate environment cohort provenance,PASSED
+G13,Correction-exposure sensitivity mask,PASSED
+G14,Validation-only recalibration parameters,PASSED
+G15,Checkpoint tensor restoration and inference runtime verification,PASSED
+G16,Frozen statistical protocol implementation verification,PASSED
+G17,Controlled test evaluation authorization,PENDING

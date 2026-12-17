@@ -1,0 +1,5 @@
+Configuration,Loss,Expected_Loss,Observed_Loss,Maximum_Gradient_Error,Reduction,Verification
+A0_Full_EMATv3,Magnitude_Weighted_MSE,0.21321200000000001,0.21321200000000001,0,Mean,Passed
+A1_Mean_Pooling,Magnitude_Weighted_MSE,0.21321200000000001,0.21321200000000001,0,Mean,Passed
+A2_No_Feature_Gate,Magnitude_Weighted_MSE,0.21321200000000001,0.21321200000000001,0,Mean,Passed
+A3_Ordinary_MSE,Ordinary_MSE,0.043079999999999993,0.043079999999999993,0,Mean,Passed

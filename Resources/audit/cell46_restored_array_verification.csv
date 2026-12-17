@@ -1,0 +1,10 @@
+Split,Array,Shape,Dtype,Hash_Verified
+Train,X,"(34000, 20, 16)",float32,True
+Train,y,"(34000,)",float32,True
+Train,y_reference,"(34000,)",float64,True
+Validation,X,"(4900, 20, 16)",float32,True
+Validation,y,"(4900,)",float32,True
+Validation,y_reference,"(4900,)",float64,True
+Test,X,"(9820, 20, 16)",float32,True
+Test,y,"(9820,)",float32,True
+Test,y_reference,"(9820,)",float64,True
