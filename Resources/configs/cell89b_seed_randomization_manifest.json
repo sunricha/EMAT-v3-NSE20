@@ -1,0 +1,42 @@
+{
+    "Additional_Training_Authorized": false,
+    "Cell": "89B",
+    "Dataset": "Original NSE-20",
+    "Frozen_Predictions_Modified": false,
+    "Models_Trained": 0,
+    "NSE50_Used": false,
+    "New_Optimizer_Steps": 0,
+    "New_Signed_Attribution_Values": 384000,
+    "Notebook_Q_Used": false,
+    "Numerical_Flags_Retained": true,
+    "Option_C_Activated": false,
+    "Original_Models_Modified": false,
+    "Primary_Attributions_Modified": false,
+    "Randomization_Draws_Per_Trained_Model": 1,
+    "Randomization_Integration_Steps": 64,
+    "Randomization_Observations": 30,
+    "Randomization_Observations_Per_Regime": 10,
+    "Randomization_Records": 1200,
+    "Randomization_Reference": "Training_Mean",
+    "Randomization_Sampling_Seed": 8902,
+    "Randomization_Variants": [
+        "Head_Only",
+        "Full_Model"
+    ],
+    "Randomized_Models_Trained": false,
+    "Randomized_Models_Used_For_Forecast_Evaluation": false,
+    "Saved_Resources": {
+        "tables/cell89b_randomization_sample.csv": "748e8eb433c01409dee388628bee7b3e93ed1d04ae5e8e1834c93959b0f37cec",
+        "tables/cell89b_randomization_summary.csv": "9e10636e82fe84d4edf591ae56d3acc41f9a4bbdefd595c1ec6cb6f7b8398834",
+        "tables/cell89b_randomized_signed_attributions.csv": "2fc97ce4c7916ebceffb7cee5e05832317f90c9bb07cfae7e841f6d8c5642bb0",
+        "tables/cell89b_seed_stability_observations.csv": "c7acf38a2b5ca597fc6b70a610bf3f86d65e2ff2ae5840817d196a8940f367e5",
+        "tables/cell89b_seed_stability_summary.csv": "edb4d7eca374c78695f004247100408bac677f403c53e5384406a331cea7c8c2"
+    },
+    "Seed_Pairs_Per_Configuration": 10,
+    "Seed_Pairs_Statistically_Independent": false,
+    "Seed_Stability_Descriptive_Only": true,
+    "Seed_Stability_Observations_Per_Pair": 900,
+    "Seed_Stability_Records": 36000,
+    "Stage": "V",
+    "Total_Seed_Pairs": 40
+}

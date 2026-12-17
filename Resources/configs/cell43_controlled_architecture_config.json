@@ -1,0 +1,64 @@
+{
+    "Stage": "IV",
+    "Cell": 43,
+    "Dataset": "Original NSE-20",
+    "Architecture": {
+        "input_dim": 16,
+        "seq_len": 20,
+        "d_model": 64,
+        "nhead": 4,
+        "num_layers": 2,
+        "dim_feedforward": 128,
+        "dropout": 0.1
+    },
+    "Configurations": {
+        "A0_Full_EMATv3": {
+            "feature_gate": true,
+            "pooling": "last",
+            "loss": "Magnitude_Weighted_MSE"
+        },
+        "A1_Mean_Pooling": {
+            "feature_gate": true,
+            "pooling": "mean",
+            "loss": "Magnitude_Weighted_MSE"
+        },
+        "A2_No_Feature_Gate": {
+            "feature_gate": false,
+            "pooling": "last",
+            "loss": "Magnitude_Weighted_MSE"
+        },
+        "A3_Ordinary_MSE": {
+            "feature_gate": true,
+            "pooling": "last",
+            "loss": "Ordinary_MSE"
+        }
+    },
+    "Expected_Parameter_Counts": {
+        "A0_Full_EMATv3": 73937,
+        "A1_Mean_Pooling": 73937,
+        "A2_No_Feature_Gate": 73665,
+        "A3_Ordinary_MSE": 73937
+    },
+    "Position_Embedding": "Learnable; normal initialization SD 0.02",
+    "Feature_Gate": "Elementwise sigmoid of linear feature projection",
+    "Transformer_Norm_First": false,
+    "Batch_First": true,
+    "Attention_Mask": "None; entire input window observable at origin t",
+    "Regression_Head": "LayerNorm-Linear-GELU-Dropout-Linear",
+    "Output_Activation": "None",
+    "Architecture_Source_SHA256": "4dff37e7bcbe5aed55e54000403aa32ad01c196a28a4388f48f4df8aaeecce37",
+    "Verification_Device": "CPU",
+    "PyTorch_Version": "2.14.1+cpu",
+    "Verification_Seed": 42,
+    "Matched_Parameter_Test_Passed": true,
+    "Forward_Pass_Test_Passed": true,
+    "Gradient_Connectivity_Test_Passed": true,
+    "Training_Initialization_Frozen": false,
+    "Training_Loss_Implementation_Frozen": false,
+    "Training_Hyperparameters_Frozen": false,
+    "Optimizer_Steps_Performed": 0,
+    "Models_Trained": 0,
+    "Model_Training_Authorized": false,
+    "Notebook_Q_Used": false,
+    "NSE50_Used": false
+}

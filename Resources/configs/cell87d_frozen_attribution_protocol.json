@@ -1,0 +1,143 @@
+{
+    "Additional_Training_Authorized": false,
+    "Alternative_References": [
+        "Training_Median",
+        "Representative_Training_Sequence"
+    ],
+    "Architecture_Source_SHA256": "4dff37e7bcbe5aed55e54000403aa32ad01c196a28a4388f48f4df8aaeecce37",
+    "Attribution_Analysis_Descriptive": true,
+    "Attribution_Causal_Interpretation": false,
+    "Attribution_Robustness": [
+        "Integration resolution",
+        "Alternative training references",
+        "Training seed stability",
+        "Correction exposure sensitivity",
+        "Parameter randomization sanity check",
+        "Grouped input perturbation"
+    ],
+    "Balanced_Regime_Sample_Represents_Natural_Regime_Prevalence": false,
+    "Cell": "87D",
+    "Completeness_Backend": "Same differentiable mathematical backend",
+    "Completeness_Identity": "Sum IG equals f(x) minus f(reference)",
+    "Configurations": [
+        "A0_Full_EMATv3",
+        "A1_Mean_Pooling",
+        "A2_No_Feature_Gate",
+        "A3_Ordinary_MSE"
+    ],
+    "Dataset": "Original NSE-20",
+    "Explained_Output": "Original next-day log-return model output",
+    "Feature_Importance": "Sum absolute attributions across time",
+    "Frozen_Correction_Mask_SHA256": "4cbae7fcd9fe6f3193869335394af6083e6dd3cf655e38161a5057ee6233a934",
+    "Frozen_Prediction_Panel_SHA256": "5425d4f5ae52a67f99cf97239b174e9f1036d5d4a44aca275948383d7b7735cc",
+    "Implementation": "Native PyTorch",
+    "Input_Features": [
+        "Open",
+        "High",
+        "Low",
+        "Close",
+        "Adj_Close",
+        "Volume_Log",
+        "Log_Return",
+        "HL_Range",
+        "OC_Return",
+        "Volume_Log_Change",
+        "MA_5",
+        "MA_10",
+        "Volatility_5",
+        "Volatility_10",
+        "Momentum_5",
+        "Momentum_10"
+    ],
+    "Integration_Rule": "Trapezoidal",
+    "Integration_Steps_Definition": "Number of intervals; n_steps + 1 gradient evaluation points",
+    "Method": "Integrated Gradients",
+    "Models": 20,
+    "Models_Trained": 0,
+    "NSE50_Used": false,
+    "New_Optimizer_Steps": 0,
+    "Normalized_Importance": "Divide absolute attribution mass by total absolute attribution mass within observation",
+    "Notebook_Q_Used": false,
+    "Numerical_Backend_Decision": {
+        "Attribution_Backend": "GPU mathematical attention",
+        "Attribution_Backend_Sensitivity_Required": true,
+        "Authorization": "Proceed with attribution preparation; retain numerical limitations and audit sample-specific discrepancies.",
+        "Completeness_Output_Backend": "Same differentiable mathematical path",
+        "Frozen_Statistical_Predictions_Changed": false,
+        "GPU_Fast_Path_Probe_Exact": true,
+        "GPU_Gradient_Math_Probe_Exact": true,
+        "Maximum_Gradient_Error_Percent_Forecast_SD": 2.6322431838733302,
+        "Maximum_Gradient_Frozen_Difference": 1.1648517102003098e-06,
+        "Original_Compatibility_ATOL": 1e-07,
+        "Original_Compatibility_RTOL": 1e-05,
+        "Original_Tolerance_Relaxed": false,
+        "Probe_Observations_Per_Model": 64
+    },
+    "Observations_Per_Regime": 300,
+    "Option_C_Activated": false,
+    "Primary_Attribution_Records": 18000,
+    "Primary_Attribution_Scale": "Signed contribution to model output",
+    "Primary_Integration_Steps": 64,
+    "Primary_Reference": "Training_Mean",
+    "Primary_Sampled_Observations": 900,
+    "Recalibrated_Forecasts_Explained": false,
+    "Reference_Fitting_Split": "Train",
+    "Report_Absolute_Completeness_Residual": true,
+    "Report_Raw_And_Normalized_Attributions": true,
+    "Report_Scale_Normalized_Completeness_Residual": true,
+    "Representative_Reference_Metadata": {
+        "Date": "2021-03-01 00:00:00",
+        "Regime": "Low",
+        "Squared_Distance_To_Training_Mean": 50.897319189894574,
+        "Ticker": "INFY.NS",
+        "Training_Sequence_Index": 14845
+    },
+    "Sample_Common_Across_Models": true,
+    "Sampling_Method": "Equal stock-stratified allocation within regime, subject to available stock-regime observations",
+    "Sampling_Seed": 42,
+    "Sampling_Uses_Attribution_Results": false,
+    "Sampling_Uses_Forecast_Errors": false,
+    "Sampling_Uses_Targets": false,
+    "Sampling_With_Replacement": false,
+    "Saved_Resources": {
+        "audit/cell87d_architecture_restoration_audit.csv": "2f9ede9c1423321a7661e592793fc559f522443ae41d4c271c207707ebe16024",
+        "audit/cell87d_frozen_model_restoration_audit.csv": "13c9c60f411d6396d695fdd24006d47340aef0ccb38f8fd09305e1e1bcf3eff0",
+        "audit/cell87d_numerical_backend_audit.csv": "1c3bcdadebbea439769db275a4b44af2e5ad02b5cd8a670dc032d65bb9132a38",
+        "audit/cell87d_stock_regime_sampling_allocation.csv": "e7b26fedbcd92b884d58a2361a342ed073876885986f209050b8253dec816e7f",
+        "audit/cell87d_training_reference_audit.csv": "627a675c180a36573386d3632cb04a67e86439723caee72a52b1244f9b26bcb9",
+        "tables/cell87d_attribution_sample_coverage.csv": "18a7df5059f4e13681a7e8c1eaaa4ec3c531288737e069ec0adabe2ea41e2d13",
+        "tables/cell87d_frozen_attribution_references.csv": "b330575cd3c5e1192d7e413ffc3f5a59029d28587c2822f9a546a47bd0b7354f",
+        "tables/cell87d_frozen_attribution_sample.csv": "99f79b54812e28c01ccbc63490f3f629c8f944424add642bdcc62468afce1133"
+    },
+    "Seed_Cohorts": {
+        "Additional_Two_Seeds": [
+            31415,
+            27182
+        ],
+        "Expanded_Five_Seeds_Exploratory": [
+            42,
+            123,
+            2026,
+            31415,
+            27182
+        ],
+        "Original_Three_Seeds": [
+            42,
+            123,
+            2026
+        ]
+    },
+    "Sensitivity_Integration_Steps": [
+        32,
+        128
+    ],
+    "Sensitivity_Population": "Exclude correction-exposed observations from the same primary sample",
+    "Sensitivity_Sample_Replacement": false,
+    "Sequence_Length": 20,
+    "Stage": "V",
+    "Temporal_Importance": "Sum absolute attributions across features",
+    "Test_Sequence_SHA256": "028ae285687f1f4cde89a9cb40088b323968956811d96fc169eb8b1e8bbd4e6d",
+    "Training_Reference_Observations": 34000,
+    "Training_Sequence_SHA256": "1397fe356b6e05538ff97038912fcba4766be94bc469cd2d36660d27b421352e",
+    "Zero_Attribution_Mass_Policy": "Normalized attribution undefined; report separately"
+}

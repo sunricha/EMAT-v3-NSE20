@@ -1,0 +1,43 @@
+{
+    "Stage": "IV",
+    "Cell": 41,
+    "Dataset": "Original NSE-20",
+    "Chronological_Splits": {
+        "Train": [
+            "2016-01-18",
+            "2022-12-30"
+        ],
+        "Validation": [
+            "2023-01-02",
+            "2024-01-01"
+        ],
+        "Test": [
+            "2024-01-02",
+            "2025-12-29"
+        ]
+    },
+    "Origin_And_Target_Inside_Same_Split": true,
+    "Boundary_Crossing_Targets_Excluded": true,
+    "Backward_Historical_Input_Context_Allowed": true,
+    "Forecast_Information_Cutoff": "t",
+    "Input_Window": 20,
+    "Eligible_Origin_Counts": {
+        "Train": 34360,
+        "Validation": 4900,
+        "Test": 9820
+    },
+    "Scaler_Fit_Split": "Train",
+    "Scaler_Fit_Population": "Eligible training origin rows",
+    "Scaler_SHA256": "fd8bde175bc586b71f39453f1a2ea0a1947fd1d60ca95208b8c3bb71cea08d41",
+    "Scaled_History_SHA256": "2868cdbc12ce27380b980f32330104170e5b21dfdafe87c894845352f5e6a9f3",
+    "Target_Scaled": false,
+    "Target_Precision": "float64",
+    "Historical_Feature_Definitions_Preserved": true,
+    "Final_Sequence_Populations_Frozen": false,
+    "Regime_Thresholds_Frozen": false,
+    "Saved_History_Roundtrip_Verified": true,
+    "Model_Training_Authorized": false,
+    "Model_Training_Performed": false,
+    "Notebook_Q_Used": false,
+    "NSE50_Used": false
+}

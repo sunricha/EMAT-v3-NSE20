@@ -1,0 +1,35 @@
+{
+    "Additional_Ablations_Authorized": false,
+    "Additional_Training_Authorized": false,
+    "CPU_Initialization_Compatibility_Verified": true,
+    "Candidate_Run_Audit_SHA256": "99ba923731d3e1e4d4bce7192135a1fefd7733b03316e846a93c2e16d69336bc",
+    "Cross_Runtime_Training_Equivalence_Proven": false,
+    "Current_GPU_Environment_SHA256": "8ad969c6d957ad247f27e79a9824fa95fb510168bf1c3fabd43b26466d7fac04",
+    "Dataset": "Original NSE-20",
+    "Environment_Deviation_Approved": false,
+    "Exact_Cross_Runtime_Inference_Match": true,
+    "Extension_Criteria_Triggered": 4,
+    "NSE50_Used": false,
+    "Next_Action": "Review environment deviation before Cell 62",
+    "Notebook_Q_Used": false,
+    "Optimizer_Steps": 0,
+    "Original_Completed_Runs": 12,
+    "Original_GPU_Environment_SHA256": "0cc9598976cdfdee6602cdb1094f5f7b3652f9fec37fe392867a1d8cbb5077f0",
+    "Original_Research_Results_Modified": false,
+    "Original_Seeds": [
+        42,
+        123,
+        2026
+    ],
+    "Original_Training_Engine_SHA256": "c46c94004f10c72910b0e05a362b9f7b076114998d14d4c62729572ca99b2834",
+    "Proposed_Additional_Runs": 8,
+    "Proposed_Additional_Seeds": [
+        31415,
+        27182
+    ],
+    "R5_Restoration_Manifest_SHA256": "eb89b4336c82587535ae2688a0b1f43fbe3b53b5d0d041c6b5e52f5267bddf74",
+    "Reference_Regeneration_Audit_SHA256": "267979477560d805a864c1a0a9d8a7e1f2a71e2e8e66660dd66cca7474522645",
+    "Restoration_Completed": true,
+    "Test_Evaluation_Performed": false,
+    "Training_Invocation_Blocked": true
+}

@@ -1,0 +1,97 @@
+{
+    "Additional_Training_Authorized": false,
+    "Block_Lengths": [
+        10,
+        20,
+        40
+    ],
+    "Block_Robustness_Records": 408,
+    "Bootstrap_Replications": 2000,
+    "Bootstrap_Seed": 42,
+    "Bootstrap_Support_Records": 576,
+    "Cell": "84B",
+    "Common_Date_Resampling": true,
+    "Common_Forecast_Dates": 491,
+    "Complete_Prespecified_Family_Sizes_Preserved": true,
+    "Confidence_Level": 0.95,
+    "Contrast_Dispatcher_Source_Hashes": {
+        "r_cell78_contrast": "a482c01f0f8f3c69ce10446b12551cbf4896a692f2e037365c1739eb17866da0",
+        "r_cell78_resolve_source": "1b8ca32fef9a50fe99e6f24f477781a21f1c1f176104c8c3cb718ca8973075c9"
+    },
+    "Correction_Mask_SHA256": "4cbae7fcd9fe6f3193869335394af6083e6dd3cf655e38161a5057ee6233a934",
+    "Dataset": "Original NSE-20",
+    "Equivalence_Testing_Performed": false,
+    "Estimable_Tests": 1224,
+    "Frozen_Contrast_Definitions_SHA256": "b91fd23995b383ed06333d08c45cbdd7751a73bf5cf84ce6687c25ae62bfae98",
+    "Frozen_Contrasts": 68,
+    "Frozen_Protocol_SHA256": "e7103ffb6d44f1eec6eb30b67544af0debd895981b81066b2cb1c12092edd63c",
+    "HAC_Verification_Completed": false,
+    "Holm_Family_Records": 72,
+    "Holm_Rejections_All_Analysis_Combinations": 100,
+    "Independent_Confirmatory_Test": false,
+    "Individual_Seed_Effect_Records": 680,
+    "Inference_Records": 1224,
+    "Invalid_Draws_Silently_Dropped": false,
+    "Joint_Calibration_F5_F6_Completed": false,
+    "Models_Trained": 0,
+    "Moving_Blocks": "Overlapping non-circular",
+    "Multiplicity_Method": "Holm",
+    "NSE50_Used": false,
+    "New_Neural_Forecasts_Generated": 0,
+    "New_Optimizer_Steps": 0,
+    "Next_Task": "Pooled and conditional joint calibration inference",
+    "Notebook_Q_Used": false,
+    "Option_C_Activated": false,
+    "Point_Estimate_Reproduction_Checks": 1344,
+    "Populations": {
+        "Correction_Unexposed_Sensitivity": 9231,
+        "Primary_Full_Corrected_Test": 9820
+    },
+    "Prediction_Panel_SHA256": "5425d4f5ae52a67f99cf97239b174e9f1036d5d4a44aca275948383d7b7735cc",
+    "Primary_Block_Length": 20,
+    "Primary_Cohort": "Original_Three_Seeds",
+    "Primary_Cohort_Block20_Holm_Rejections": 11,
+    "Primary_Forecast_Variant": "Original",
+    "Recalibration_Parameter_SHA256": "8e0647e0217a6e9092058551b7ca9026f98abbfe5d7b47d927ad7cdb0f6f3cd1",
+    "Recalibration_Refitted": false,
+    "Regime_Thresholds_Reestimated": false,
+    "Sampling_Uncertainty_Conditional_On_Trained_Models": true,
+    "Saved_Resources": {
+        "audit/cell84b_bootstrap_support_audit.csv": "9de80b049b2b905a241c75719c1e381aa11177558e693a6f615d47643665cbd4",
+        "audit/cell84b_holm_family_audit.csv": "34015f6b6f5476422a0eeb805b0c1a7470de4031f06086b774239b3ec8ace035",
+        "audit/cell84b_point_estimate_reproduction.csv": "cd28136e9190c77c47d5ccac0f374f3d9727f11067e26cfa9d9f87d1caeba3dd",
+        "tables/cell84b_block_length_robustness.csv": "00a91e3d57ddcded066b867c3a545041696c14498bd37d8b23603a2566bec328",
+        "tables/cell84b_frozen_statistical_inference.csv": "20f8a784d2fe0f958b09f6803c8b4f3cab1fa44a5997817a9fce0131dbe1486d",
+        "tables/cell84b_individual_seed_effects.csv": "d5d4dd8fb509f67eae1f181bb1173bf0d86ccb81a0cf3772e817d6c7919e3f1d",
+        "tables/cell84b_seed_uncertainty_summary.csv": "b4df961617d8a61b7c0394b2eb1993e7c7882abe0d9a120daea3890e27b2e98c"
+    },
+    "Seed_Cohorts": {
+        "Additional_Two_Seeds": [
+            31415,
+            27182
+        ],
+        "Expanded_Five_Seeds_Exploratory": [
+            42,
+            123,
+            2026,
+            31415,
+            27182
+        ],
+        "Original_Three_Seeds": [
+            42,
+            123,
+            2026
+        ]
+    },
+    "Seed_Estimand": "Mean paired seed-specific effects",
+    "Seed_Summary_Records": 408,
+    "Stage": "IV",
+    "Statistical_Families": {
+        "F1_Pooled_Loss": 8,
+        "F2_Architectural_Diagnostics": 15,
+        "F3_Regime_Loss_Interactions": 18,
+        "F4_Regime_Diagnostic_Interactions": 27
+    },
+    "Statistical_Implementation_SHA256": "16cababf579ecc76424fe6f9e180577e4c25fa2ddfc259db1c050bc526d5dfcb",
+    "Test_Driven_Configuration_Selection": false
+}

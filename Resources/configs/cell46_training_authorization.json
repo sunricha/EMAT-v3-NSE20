@@ -1,0 +1,30 @@
+{
+  "Additional_Ablations_Authorized": false,
+  "Additional_Seeds_Authorized": false,
+  "Authorized_Configurations": [
+    "A0_Full_EMATv3",
+    "A1_Mean_Pooling",
+    "A2_No_Feature_Gate",
+    "A3_Ordinary_MSE"
+  ],
+  "Authorized_Initial_Runs": 12,
+  "Authorized_Seeds": [
+    42,
+    123,
+    2026
+  ],
+  "Dataset": "Original NSE-20",
+  "Evaluation_Protocol_SHA256": "e7103ffb6d44f1eec6eb30b67544af0debd895981b81066b2cb1c12092edd63c",
+  "GPU_Environment_SHA256": "0cc9598976cdfdee6602cdb1094f5f7b3652f9fec37fe392867a1d8cbb5077f0",
+  "Model_Training_Performed": false,
+  "Models_Trained": 0,
+  "NSE50_Used": false,
+  "Notebook_Q_Used": false,
+  "Optimizer_Steps": 0,
+  "Restoration_Manifest_SHA256": "5fff68cdccb07d2ec32c598c85b4a84d86f9c591f125b247b012653d80cdd616",
+  "Test_Driven_Configuration_Selection": false,
+  "Total_Training_Gates": 12,
+  "Training_Authorized": true,
+  "Training_Config_SHA256": "512a675443147794401f6380e0848743621a354f93052e904f08e589655a99aa",
+  "Training_Gates_Passed": 12
+}

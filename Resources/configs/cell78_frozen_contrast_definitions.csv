@@ -1,0 +1,69 @@
+Contrast_ID,Model,Reference,Purpose,Metric,Estimand,Family,Priority,Regime_A,Regime_B
+C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,MSE,Model minus reference,F1_Pooled_Loss,Primary,,
+C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,MAE,Model minus reference,F1_Pooled_Loss,Primary,,
+C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,Forecast_SD,Model minus reference,F2_Architectural_Diagnostics,Primary,,
+C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,RES,Model minus reference,F2_Architectural_Diagnostics,Primary,,
+C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,MCB,Model minus reference,F2_Architectural_Diagnostics,Primary,,
+C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,Mean_Bias_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,
+C01,A0_Full_EMATv3,A1_Mean_Pooling,Temporal pooling,Scaling_Miscalibration_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,
+C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,MSE,Model minus reference,F1_Pooled_Loss,Primary,,
+C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,MAE,Model minus reference,F1_Pooled_Loss,Primary,,
+C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,Forecast_SD,Model minus reference,F2_Architectural_Diagnostics,Primary,,
+C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,RES,Model minus reference,F2_Architectural_Diagnostics,Primary,,
+C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,MCB,Model minus reference,F2_Architectural_Diagnostics,Primary,,
+C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,Mean_Bias_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,
+C02,A0_Full_EMATv3,A2_No_Feature_Gate,Feature gating,Scaling_Miscalibration_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,
+C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,MSE,Model minus reference,F1_Pooled_Loss,Primary,,
+C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,MAE,Model minus reference,F1_Pooled_Loss,Primary,,
+C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,Forecast_SD,Model minus reference,F2_Architectural_Diagnostics,Primary,,
+C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,RES,Model minus reference,F2_Architectural_Diagnostics,Primary,,
+C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,MCB,Model minus reference,F2_Architectural_Diagnostics,Primary,,
+C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,Mean_Bias_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,
+C03,A0_Full_EMATv3,A3_Ordinary_MSE,Magnitude weighting,Scaling_Miscalibration_Component,Model minus reference,F2_Architectural_Diagnostics,Primary,,
+C04,A0_Full_EMATv3,Training_Ticker_Mean,Relative forecasting skill,MSE,Model minus reference,F1_Pooled_Loss,Primary,,
+C04,A0_Full_EMATv3,Training_Ticker_Mean,Relative forecasting skill,MAE,Model minus reference,F1_Pooled_Loss,Primary,,
+C01,A0_Full_EMATv3,A1_Mean_Pooling,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low
+C01,A0_Full_EMATv3,A1_Mean_Pooling,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low
+C01,A0_Full_EMATv3,A1_Mean_Pooling,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low
+C01,A0_Full_EMATv3,A1_Mean_Pooling,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low
+C01,A0_Full_EMATv3,A1_Mean_Pooling,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low
+C01,A0_Full_EMATv3,A1_Mean_Pooling,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low
+C01,A0_Full_EMATv3,A1_Mean_Pooling,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low
+C01,A0_Full_EMATv3,A1_Mean_Pooling,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low
+C01,A0_Full_EMATv3,A1_Mean_Pooling,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low
+C01,A0_Full_EMATv3,A1_Mean_Pooling,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low
+C01,A0_Full_EMATv3,A1_Mean_Pooling,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium
+C01,A0_Full_EMATv3,A1_Mean_Pooling,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium
+C01,A0_Full_EMATv3,A1_Mean_Pooling,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium
+C01,A0_Full_EMATv3,A1_Mean_Pooling,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium
+C01,A0_Full_EMATv3,A1_Mean_Pooling,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium
+C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low
+C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low
+C02,A0_Full_EMATv3,A2_No_Feature_Gate,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low
+C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low
+C02,A0_Full_EMATv3,A2_No_Feature_Gate,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low
+C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low
+C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low
+C02,A0_Full_EMATv3,A2_No_Feature_Gate,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low
+C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low
+C02,A0_Full_EMATv3,A2_No_Feature_Gate,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low
+C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium
+C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium
+C02,A0_Full_EMATv3,A2_No_Feature_Gate,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium
+C02,A0_Full_EMATv3,A2_No_Feature_Gate,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium
+C02,A0_Full_EMATv3,A2_No_Feature_Gate,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium
+C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low
+C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,Medium,Low
+C03,A0_Full_EMATv3,A3_Ordinary_MSE,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low
+C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low
+C03,A0_Full_EMATv3,A3_Ordinary_MSE,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,Medium,Low
+C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low
+C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Low
+C03,A0_Full_EMATv3,A3_Ordinary_MSE,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low
+C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low
+C03,A0_Full_EMATv3,A3_Ordinary_MSE,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Low
+C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MSE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium
+C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MAE,(Model-Reference)_A minus (Model-Reference)_B,F3_Regime_Loss_Interactions,Primary,High,Medium
+C03,A0_Full_EMATv3,A3_Ordinary_MSE,,RES,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium
+C03,A0_Full_EMATv3,A3_Ordinary_MSE,,MCB,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium
+C03,A0_Full_EMATv3,A3_Ordinary_MSE,,Forecast_SD,(Model-Reference)_A minus (Model-Reference)_B,F4_Regime_Diagnostic_Interactions,Primary,High,Medium

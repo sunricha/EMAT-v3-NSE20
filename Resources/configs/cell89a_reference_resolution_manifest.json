@@ -1,0 +1,77 @@
+{
+    "Additional_Training_Authorized": false,
+    "Cell": "89A",
+    "Cohort_Summary_Records": 384,
+    "Common_Observations": 180,
+    "Dataset": "Original NSE-20",
+    "Frozen_Predictions_Modified": false,
+    "Individual_New_Attributions": 4608000,
+    "Model_Fingerprints_Preserved": true,
+    "Model_Summary_Records": 640,
+    "Models": 20,
+    "Models_Trained": 0,
+    "NSE50_Used": false,
+    "New_Optimizer_Steps": 0,
+    "Notebook_Q_Used": false,
+    "Numerical_Flags_Retained": true,
+    "Observations_Per_Regime": 60,
+    "Option_C_Activated": false,
+    "Primary_Attributions_Modified": false,
+    "Primary_Comparison": "Original saved Training_Mean 64-step IG",
+    "Reference_Fitting_Split": "Train",
+    "Relative_L1_Denominator": "Original 64-step attribution mass",
+    "Robustness_Records": 14400,
+    "Sampling_Method": "Stock-stratified within regime",
+    "Sampling_Seed": 89,
+    "Sampling_Uses_Attribution_Results": false,
+    "Saved_Resources": {
+        "tables/cell89a_cohort_robustness_summary.csv": "74e79500e0ae7e4d81938a573fa4dee9566dba70a6d16048c69259acf8714c10",
+        "tables/cell89a_common_robustness_sample.csv": "50703e260db5b61532695affb4e23adfe8b244849085a6a5e89f275fd4c4af95",
+        "tables/cell89a_model_robustness_summary.csv": "68aa3c3ae330c0fddbac5c73a3c97cb108b5d9bdeca7ac23b81db4a7f82b01d9",
+        "tables/cell89a_observation_robustness.csv": "b90701f7f0f24129c6f7d2c215c83574ae3ae8c5129553e1a6d6dc95102b7403",
+        "tables/cell89a_robustness_ig_A0_Full_EMATv3_seed123.csv": "2d30e9aeacb1ca28a3fb94469f788eccb0f50536e198bc231518d40bbc0c33fe",
+        "tables/cell89a_robustness_ig_A0_Full_EMATv3_seed2026.csv": "9b5615101163181c046f45aee9fa5722b456da07e848a468a458da5c6b1cd77d",
+        "tables/cell89a_robustness_ig_A0_Full_EMATv3_seed27182.csv": "feea9399eca75d722c284fa67ae90150703d726985d20aa4d0d5a9b81fbf4c0e",
+        "tables/cell89a_robustness_ig_A0_Full_EMATv3_seed31415.csv": "fcb2f9b375722fbf7c463ec1c4d270dfa7aae21328a72ff3f1a205a7d894edd7",
+        "tables/cell89a_robustness_ig_A0_Full_EMATv3_seed42.csv": "a0970409c13574419790f5c8e58309a8d8e0739c49cfe37c11652fbf0a79957c",
+        "tables/cell89a_robustness_ig_A1_Mean_Pooling_seed123.csv": "83e81e5d5fb611e759ce821cec84cb0b089d54f66976eb09f5ec3cfb077c2db3",
+        "tables/cell89a_robustness_ig_A1_Mean_Pooling_seed2026.csv": "578c58486654a0d3d54ec439ea9eae9215c0755e42421b87fdfb948c81a406d6",
+        "tables/cell89a_robustness_ig_A1_Mean_Pooling_seed27182.csv": "32d6955423f972e4b6c3f36b45b9a9335625583c1a497da03dd6b69da38c2963",
+        "tables/cell89a_robustness_ig_A1_Mean_Pooling_seed31415.csv": "395b850ad9003e4363ed7627694a10f5814e8a33bcf6a86bd49fc40da4a54c91",
+        "tables/cell89a_robustness_ig_A1_Mean_Pooling_seed42.csv": "647417f68962b29b92042a18a9cb05386c54be96aa52d678f4dc5fe9ca88a905",
+        "tables/cell89a_robustness_ig_A2_No_Feature_Gate_seed123.csv": "d900092f661a37cba1de4b8b1afbea6787001084234e87bbf34dce53fbffa524",
+        "tables/cell89a_robustness_ig_A2_No_Feature_Gate_seed2026.csv": "07acebf59b14851d4df52fb8d15388573f3699299910b4d675b2af65730c965f",
+        "tables/cell89a_robustness_ig_A2_No_Feature_Gate_seed27182.csv": "5c4111c5a86344da0a9d2cc21ffb34d4230ed4b2ecf92c6560327ad8cceaff9e",
+        "tables/cell89a_robustness_ig_A2_No_Feature_Gate_seed31415.csv": "9f03bfa359eb97ecb337a80e1b219b5ab0241d1c45b6a56bc43f6406b9cec1a1",
+        "tables/cell89a_robustness_ig_A2_No_Feature_Gate_seed42.csv": "07f9dbef5ef4177fd9df23ce4bbb8f9a8173cfc9e927dcd1033da55be65ba800",
+        "tables/cell89a_robustness_ig_A3_Ordinary_MSE_seed123.csv": "d48857e6eb9faddc4b9fc0f310d133416ac4e655417d3bc23d8b0c491895cab0",
+        "tables/cell89a_robustness_ig_A3_Ordinary_MSE_seed2026.csv": "0a6cd272f6ce1613db2d5ac4ff529f24d304ba19c41e34b8dc715e545c30e8ba",
+        "tables/cell89a_robustness_ig_A3_Ordinary_MSE_seed27182.csv": "70055c53267bf9b0ddb2ad0f339ed8bcfbd1d002dab86d6b5444a443a90e6170",
+        "tables/cell89a_robustness_ig_A3_Ordinary_MSE_seed31415.csv": "7f92274121b3dd2ae3b94f5e1accb0b87d17270b1e26b422683b0f13ad72586d",
+        "tables/cell89a_robustness_ig_A3_Ordinary_MSE_seed42.csv": "9e94c0e06dd208a6e729f2d62075c2780a7da965bfa6dbe709aa48560470bc04"
+    },
+    "Seed_Averaging": "Equal weight",
+    "Stage": "V",
+    "Variants": [
+        {
+            "Name": "Mean_32",
+            "Reference": "Training_Mean",
+            "Steps": 32
+        },
+        {
+            "Name": "Mean_128",
+            "Reference": "Training_Mean",
+            "Steps": 128
+        },
+        {
+            "Name": "Median_64",
+            "Reference": "Training_Median",
+            "Steps": 64
+        },
+        {
+            "Name": "Representative_64",
+            "Reference": "Representative_Training_Sequence",
+            "Steps": 64
+        }
+    ]
+}

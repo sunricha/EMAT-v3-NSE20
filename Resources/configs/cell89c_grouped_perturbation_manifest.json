@@ -1,0 +1,342 @@
+{
+    "Additional_Training_Authorized": false,
+    "Agreement_Records": 7200,
+    "Attribution_Agreement_Proves_Causality": false,
+    "Cell": "89C",
+    "Common_Observations": 180,
+    "Dataset": "Original NSE-20",
+    "Feature_Engineering_Identities_Guaranteed": false,
+    "Feature_Group_Size_Affects_Results": true,
+    "Feature_Groups": 6,
+    "Frozen_Models": 20,
+    "Frozen_Predictions_Modified": false,
+    "Group_Definitions": [
+        {
+            "Feature_Indices": [
+                0,
+                1,
+                2,
+                3,
+                4
+            ],
+            "Group": "Price_Levels",
+            "Group_Type": "Feature",
+            "Time_Indices": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19
+            ]
+        },
+        {
+            "Feature_Indices": [
+                5,
+                9
+            ],
+            "Group": "Volume",
+            "Group_Type": "Feature",
+            "Time_Indices": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19
+            ]
+        },
+        {
+            "Feature_Indices": [
+                6,
+                7,
+                8
+            ],
+            "Group": "Return_And_Range",
+            "Group_Type": "Feature",
+            "Time_Indices": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19
+            ]
+        },
+        {
+            "Feature_Indices": [
+                10,
+                11
+            ],
+            "Group": "Moving_Averages",
+            "Group_Type": "Feature",
+            "Time_Indices": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19
+            ]
+        },
+        {
+            "Feature_Indices": [
+                12,
+                13
+            ],
+            "Group": "Volatility",
+            "Group_Type": "Feature",
+            "Time_Indices": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19
+            ]
+        },
+        {
+            "Feature_Indices": [
+                14,
+                15
+            ],
+            "Group": "Momentum",
+            "Group_Type": "Feature",
+            "Time_Indices": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19
+            ]
+        },
+        {
+            "Feature_Indices": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+            ],
+            "Group": "Days_minus19_to_minus15",
+            "Group_Type": "Temporal",
+            "Time_Indices": [
+                0,
+                1,
+                2,
+                3,
+                4
+            ]
+        },
+        {
+            "Feature_Indices": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+            ],
+            "Group": "Days_minus14_to_minus10",
+            "Group_Type": "Temporal",
+            "Time_Indices": [
+                5,
+                6,
+                7,
+                8,
+                9
+            ]
+        },
+        {
+            "Feature_Indices": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+            ],
+            "Group": "Days_minus9_to_minus5",
+            "Group_Type": "Temporal",
+            "Time_Indices": [
+                10,
+                11,
+                12,
+                13,
+                14
+            ]
+        },
+        {
+            "Feature_Indices": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+            ],
+            "Group": "Days_minus4_to_0",
+            "Group_Type": "Temporal",
+            "Time_Indices": [
+                15,
+                16,
+                17,
+                18,
+                19
+            ]
+        }
+    ],
+    "Model_Fingerprints_Preserved": true,
+    "Models_Trained": 0,
+    "NSE50_Used": false,
+    "New_IG_Computations": 0,
+    "New_Optimizer_Steps": 0,
+    "Notebook_Q_Used": false,
+    "Option_C_Activated": false,
+    "Perturbation_Effects_Assumed_Additive": false,
+    "Perturbation_Method": "Joint replacement of selected coordinates",
+    "Perturbation_Records": 36000,
+    "Perturbed_Inputs_Guaranteed_On_Manifold": false,
+    "Primary_Attributions_Modified": false,
+    "Reference": "Training_Mean",
+    "Reference_Fitting_Split": "Train",
+    "Sample_Reused_From": "Cell 89A",
+    "Saved_Resources": {
+        "tables/cell89c_agreement_cohort_summary.csv": "1126194eae01cf96de0507d4b55b632741adaf46a498fb4595509ea008547344",
+        "tables/cell89c_attribution_perturbation_agreement.csv": "505724aef712700b59a94b47071f05fd664e145ab061d5889961a4d204de96e7",
+        "tables/cell89c_endpoint_compatibility_audit.csv": "065938d44535a5d72a4717e59a0408d162a8884007309ff7da6935b599e8ddb5",
+        "tables/cell89c_group_cohort_summary.csv": "f7c54f7a95a77847f964b7fa153444ad7f5afcda7c197818c384bb7384707ba8",
+        "tables/cell89c_grouped_perturbation_observations.csv": "dd873731b82eb111b04748a78e7a0c20a9614179766fe4131ac8076f1c78d9bf",
+        "tables/cell89c_model_agreement_summary.csv": "60b9874f163b6295829ea885de96c5e8ef1bd780b9f58362040ed049f8851343",
+        "tables/cell89c_model_group_summary.csv": "47ef1f3964c141cc8653cd5f8acd9f95e752f9755a89e4ee6031182b7549bcb9"
+    },
+    "Stage": "V",
+    "Temporal_Groups": 4,
+    "Undefined_Rank_Correlations_Retained": true
+}

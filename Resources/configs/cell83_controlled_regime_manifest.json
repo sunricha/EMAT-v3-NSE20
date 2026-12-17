@@ -1,0 +1,95 @@
+{
+    "Additional_Training_Authorized": false,
+    "Additional_Two_Seed_Analysis_Separate": true,
+    "All_Point_Estimate_Support_Checks_Passed": true,
+    "Architectural_Effect_Summary_Records": 432,
+    "Bootstrap_Support_Checked": false,
+    "Cell": 83,
+    "Cohort_Summary_Records": 2592,
+    "Conditional_Analysis_Descriptive_Only": true,
+    "Conditional_Benchmark_Skill_Records": 480,
+    "Conditional_Performance_Records": 432,
+    "Conditional_Recalibration_Records": 288,
+    "Controlled_Models": 20,
+    "Controlled_Regime_Analysis_Completed": true,
+    "Correction_Exposure_Mask_SHA256": "4cbae7fcd9fe6f3193869335394af6083e6dd3cf655e38161a5057ee6233a934",
+    "Correction_Sensitivity_Completed": true,
+    "Dataset": "Original NSE-20",
+    "Direct_Regime_Interaction_Records": 90,
+    "Effect_Convention": "A0_minus_reference",
+    "Equivalence_Testing_Performed": false,
+    "Expanded_Five_Seed_Analysis_Exploratory": true,
+    "Forecast_Variants": [
+        "Original",
+        "Bias_Corrected",
+        "Linear_Recalibrated"
+    ],
+    "Frozen_Benchmarks": 4,
+    "Frozen_Recalibration_Parameter_SHA256": "8e0647e0217a6e9092058551b7ca9026f98abbfe5d7b47d927ad7cdb0f6f3cd1",
+    "Independent_Confirmatory_Test": false,
+    "Interaction_Convention": "Effect_in_regime_A_minus_effect_in_regime_B",
+    "Interaction_Summary_Records": 432,
+    "Limited_Support_Warning": {
+        "Population_Share_Pct_Below": 5,
+        "Stocks_Below": 10
+    },
+    "Matched_Architectural_Effect_Records": 90,
+    "Minimum_Conditional_Support": {
+        "Dates": 30,
+        "Observations": 100,
+        "Stocks": 5
+    },
+    "Models_Trained": 0,
+    "NSE50_Used": false,
+    "New_Neural_Forecasts_Generated": 0,
+    "New_Optimizer_Steps": 0,
+    "Next_Stage": "Frozen protocol statistical inference",
+    "Notebook_Q_Used": false,
+    "Option_C_Activated": false,
+    "Original_Three_Seed_Analysis_Primary": true,
+    "Pooled_Loss_Reconstruction_Checks": 288,
+    "Population_Coverage_Records": 6,
+    "Populations": {
+        "Correction_Unexposed_Sensitivity": 9231,
+        "Primary_Full_Corrected_Test": 9820
+    },
+    "Prediction_Panel_SHA256": "5425d4f5ae52a67f99cf97239b174e9f1036d5d4a44aca275948383d7b7735cc",
+    "Primary_Forecast_Variant": "Original",
+    "Recalibrated_Forecasts_Supplementary": true,
+    "Recalibration_Refitted": false,
+    "Regime_Counts": {
+        "Correction_Unexposed_Sensitivity": [
+            4918,
+            2950,
+            1363
+        ],
+        "Primary_Full_Corrected_Test": [
+            5059,
+            3216,
+            1545
+        ]
+    },
+    "Regime_Thresholds_Reestimated": false,
+    "Regimes": [
+        "Low",
+        "Medium",
+        "High"
+    ],
+    "Saved_Resources": {
+        "audit/cell83_conditional_pooled_loss_audit.csv": "f6ae332d4a50a46e7f8aad08340834783583468f6284eef80682bfedcac9dbd8",
+        "tables/cell83_conditional_benchmark_skill.csv": "244b475a4bd2729ff31dd375076749fb5b45d6c48f3ff012f945a508c2899946",
+        "tables/cell83_conditional_calibration_performance.csv": "b07a12a7754779d9996937a92014198305ed0adfa8d28b2099469c594bce64ec",
+        "tables/cell83_conditional_recalibration_transfer.csv": "b6804add49b7e03a2cc6eb2484648e01a85fd41069719790026ff2bb4777f323",
+        "tables/cell83_direct_regime_interactions.csv": "88a44885b39b6c3680d036b736e8016f9e393d408b21b0ca4e6f641d40fce882",
+        "tables/cell83_matched_regime_architectural_effects.csv": "fd9b8cc3aa58deaf6cebf59ae284dc144bedad2553e7b022843befb0c2e6a25c",
+        "tables/cell83_regime_architectural_effect_summary.csv": "4a780c3c67851f00896d54facdc7510ae7eae95cda116618bcd4ec290a89cae6",
+        "tables/cell83_regime_cohort_summary.csv": "bb9f9b0dca7f86f2f9d117a3b08424ddee7929561c94c1aa88cb953a43334209",
+        "tables/cell83_regime_interaction_summary.csv": "70b22551b10d53d1efac15c30146924af1e080f769300ad3f29641720ab6ef3c",
+        "tables/cell83_regime_population_coverage.csv": "bf8342437f2ea8f9a74cb02036afb0794640b746fc3b985595fbd096f225a710"
+    },
+    "Sensitivity_Panel_Unbalanced": true,
+    "Stage": "IV",
+    "Statistical_Implementation_SHA256": "16cababf579ecc76424fe6f9e180577e4c25fa2ddfc259db1c050bc526d5dfcb",
+    "Statistical_Inference_Performed": false,
+    "Test_Driven_Configuration_Selection": false
+}

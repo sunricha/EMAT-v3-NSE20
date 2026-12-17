@@ -1,0 +1,89 @@
+{
+    "Stage": "IV",
+    "Cell": 44,
+    "Dataset": "Original NSE-20",
+    "Seeds": [
+        42,
+        123,
+        2026
+    ],
+    "Configurations": {
+        "A0_Full_EMATv3": {
+            "feature_gate": true,
+            "pooling": "last",
+            "loss": "Magnitude_Weighted_MSE"
+        },
+        "A1_Mean_Pooling": {
+            "feature_gate": true,
+            "pooling": "mean",
+            "loss": "Magnitude_Weighted_MSE"
+        },
+        "A2_No_Feature_Gate": {
+            "feature_gate": false,
+            "pooling": "last",
+            "loss": "Magnitude_Weighted_MSE"
+        },
+        "A3_Ordinary_MSE": {
+            "feature_gate": true,
+            "pooling": "last",
+            "loss": "Ordinary_MSE"
+        }
+    },
+    "Training_Settings": {
+        "optimizer": "AdamW",
+        "learning_rate": 0.001,
+        "weight_decay": 0.0001,
+        "adam_betas": [
+            0.9,
+            0.999
+        ],
+        "adam_eps": 1e-08,
+        "batch_size": 64,
+        "max_epochs": 50,
+        "patience": 10,
+        "min_delta": 0.0,
+        "gradient_clipping": null,
+        "scheduler": null,
+        "mixed_precision": false,
+        "validation_metric": "Ordinary_MSE",
+        "drop_last": false,
+        "num_workers": 0,
+        "restore_best_checkpoint": true,
+        "target_scaling": false
+    },
+    "Initial_Planned_Runs": 12,
+    "Batches_Per_Epoch": 532,
+    "Weighted_Loss": {
+        "Alpha": 10.0,
+        "Maximum_Weight": 5.0,
+        "Reduction": "Mean weighted squared error",
+        "Normalize_By_Sum_Of_Weights": false
+    },
+    "Matched_Initialization": "CPU reference model per seed; copy compatible parameters",
+    "Matched_Batch_Order": "CPU torch.randperm with seed*100000+epoch",
+    "Model_RNG_Reset_Before_Training": true,
+    "Validation_Selection": "Minimum ordinary MSE over complete validation set",
+    "Validation_Aggregation": "Sum squared errors divided by observation count",
+    "Validation_Tie_Policy": "Retain earliest best epoch",
+    "Best_Checkpoint": "Independent deep-copied state dictionary",
+    "Nonfinite_Training_Policy": "Stop and record failed run; no silent hyperparameter change",
+    "Gradient_Clipping_Policy": "None; common controlled setting",
+    "Positional_Initialization": "Common normal distribution, SD 0.02",
+    "Exact_Historical_Initialization_Claim": false,
+    "Architecture_SHA256": "4dff37e7bcbe5aed55e54000403aa32ad01c196a28a4388f48f4df8aaeecce37",
+    "Loss_Source_SHA256": "63001363bd513cb331b2e2603c76a662808ebc5d301a904dabed2300e0439336",
+    "Scaler_SHA256": "fd8bde175bc586b71f39453f1a2ea0a1947fd1d60ca95208b8c3bb71cea08d41",
+    "Regime_Threshold_SHA256": "0a41ad29cca5227b8af83693d1147c101237b696b2971df01ffb48c8b12537ec",
+    "Initialization_Verified": true,
+    "Batch_Order_Verified": true,
+    "Loss_Values_And_Gradients_Verified": true,
+    "Deep_Copy_Verified": true,
+    "Training_Hyperparameters_Frozen": true,
+    "GPU_Determinism_Verified": false,
+    "Evaluation_Protocol_Frozen": false,
+    "Training_Authorized": false,
+    "Models_Trained": 0,
+    "Optimizer_Steps": 0,
+    "Notebook_Q_Used": false,
+    "NSE50_Used": false
+}

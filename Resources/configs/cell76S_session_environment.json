@@ -1,0 +1,20 @@
+{
+    "Additional_Training_Environment_SHA256": "8ad969c6d957ad247f27e79a9824fa95fb510168bf1c3fabd43b26466d7fac04",
+    "CUDA_Available": true,
+    "CUDA_Build": "13.0",
+    "CUDA_Matmul_TF32": false,
+    "Captured_UTC": "2026-12-10T14:24:47.367629+00:00",
+    "Cross_Runtime_Training_Equivalence_Proven": false,
+    "Deterministic_Algorithms": true,
+    "GPU": "Tesla T4",
+    "NumPy": "2.4.6",
+    "Original_Training_Environment_SHA256": "0cc9598976cdfdee6602cdb1094f5f7b3652f9fec37fe392867a1d8cbb5077f0",
+    "Pandas": "2.2.3",
+    "Platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "PyTorch": "2.14.1+cu130",
+    "Python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+    "cuDNN": 92900,
+    "cuDNN_Benchmark": false,
+    "cuDNN_Deterministic": true,
+    "cuDNN_TF32": false
+}

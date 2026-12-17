@@ -1,0 +1,30 @@
+{
+  "Attention_Backend": "Math",
+  "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+  "CUDA": "13.0",
+  "Cell": 46,
+  "Compute_Capability": [
+    7,
+    5
+  ],
+  "Cross_Runtime_Batch_Order_Verified": true,
+  "CuDNN_Benchmark": false,
+  "Deterministic_Algorithms": true,
+  "Deterministic_Warn_Only": false,
+  "Exact_CPU_Initial_States_Restored": true,
+  "Full_Training_Reproducibility_Proven": false,
+  "GPU": "Tesla T4",
+  "GPU_Forward_Backward_Verified": true,
+  "GPU_Memory_Bytes": 15637086208,
+  "Mixed_Precision": false,
+  "Models_Trained": 0,
+  "NumPy": "2.4.6",
+  "Optimizer_Steps": 0,
+  "Pandas": "2.2.3",
+  "Platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "PyTorch": "2.14.1+cu130",
+  "Python": "3.13.16",
+  "Stage": "IV",
+  "TF32": false,
+  "cuDNN": 92801
+}

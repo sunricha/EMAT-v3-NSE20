@@ -1,0 +1,109 @@
+{
+    "Additional_Ablations_Authorized": false,
+    "Additional_Batch_Orders_Verified": 6,
+    "Additional_Initializations_Verified": 8,
+    "Additional_Reference_States": [
+        {
+            "CPU_State_Verified": true,
+            "File_SHA256": "01b46ac4bb8edcde03be46f06c108f722371eb6f0fd35da743d867ce12e8705e",
+            "Relative_Path": "models/stage4_controlled/cell62_reference_state_seed31415.pt",
+            "Repeated_Initialization_Verified": true,
+            "Roundtrip_Verified": true,
+            "Seed": 31415,
+            "State_Fingerprint": "63e28529a10c2f44c84ec276232eb9a42f42a2677910a41a863cdeb6fe265873",
+            "State_Tensors": 35,
+            "Training_Authorized": false
+        },
+        {
+            "CPU_State_Verified": true,
+            "File_SHA256": "18eea552b6a58f9bc044fc933e4ed8f77725431a9bf68aeb9d72cca87160f5d8",
+            "Relative_Path": "models/stage4_controlled/cell62_reference_state_seed27182.pt",
+            "Repeated_Initialization_Verified": true,
+            "Roundtrip_Verified": true,
+            "Seed": 27182,
+            "State_Fingerprint": "03863a8d797b3540c7e2152244b26a2b95a6885343f3698f0c014661a262bde1",
+            "State_Tensors": 35,
+            "Training_Authorized": false
+        }
+    ],
+    "Additional_Reference_States_Verified": 2,
+    "Additional_Seeds_Activated": false,
+    "Additional_Training_Authorized": false,
+    "CPU_Initialization_Compatibility_Verified": true,
+    "Candidate_Additional_Runs": 8,
+    "Candidate_Additional_Seeds": [
+        31415,
+        27182
+    ],
+    "Cell": 62,
+    "Cell60_Extension_Decision_SHA256": "02b1eefc80e0b0a19f125a407f61c74e3828ee4d2a1d7132884d8a1062ad3786",
+    "Completed_Resource_Hashes_Verified": 36,
+    "Completed_Resource_Verification_Source": "Original Cell 62 execution before interruption",
+    "Cross_Runtime_Training_Equivalence_Proven": false,
+    "Dataset": "Original NSE-20",
+    "Environment_Deviation_Approved": false,
+    "Exact_Cross_Runtime_Inference_Match": true,
+    "Extension_Criteria_Triggered": 4,
+    "Final_Restoration_Status_SHA256": "1ec115b098974e625881186999d8a7e1bf766b6371f02d289aff3255b4ffda34",
+    "Interrupted_Execution_Recovered": true,
+    "Model_Training_Performed": false,
+    "NSE50_Used": false,
+    "Notebook_Q_Used": false,
+    "Optimizer_Steps": 0,
+    "Option_C_Activated": false,
+    "Original_Completed_Runs": 12,
+    "Original_GPU_Environment_SHA256": "0cc9598976cdfdee6602cdb1094f5f7b3652f9fec37fe392867a1d8cbb5077f0",
+    "Original_Reference_Fingerprints": {
+        "42": "a5b746e18a74a249dc841da56ac3a486c70ddf7191578823976c4ba515404393",
+        "123": "179b94b1494f081691a3e31d68737fcad596be47487dfd6b065d750571338551",
+        "2026": "d533ec59288dc2d3f980180c9154d56d8dae11777a6dda1b69a22f566451ecaf"
+    },
+    "Original_Run_Plan_Preserved": true,
+    "Original_Seeds": [
+        42,
+        123,
+        2026
+    ],
+    "Original_Training_Authorization_SHA256": "40e405f4f05a28b21f21d317164c0ce66542be9eaaf00f2fc543d6f033668be0",
+    "Original_Training_Engine_SHA256": "c46c94004f10c72910b0e05a362b9f7b076114998d14d4c62729572ca99b2834",
+    "Preparation_Recovery_Method": "Verified reference states and reconstructed preparation tables",
+    "Preparation_Tables": {
+        "cell62_additional_batch_order_audit.csv": {
+            "Relative_Path": "audit/cell62_additional_batch_order_audit.csv",
+            "Rows": 6,
+            "SHA256": "9adf6244abc3bf839fd0d8de337182a43f8b0eebc22b8b609573ba17fd4258e3"
+        },
+        "cell62_additional_reference_manifest.csv": {
+            "Relative_Path": "audit/cell62_additional_reference_manifest.csv",
+            "Rows": 2,
+            "SHA256": "f4c5f6f77f0357c0b5f6140186e214c3a955d7924570477a9a3d4e05ce801ad5"
+        },
+        "cell62_additional_run_plan.csv": {
+            "Relative_Path": "tables/cell62_additional_run_plan.csv",
+            "Rows": 8,
+            "SHA256": "000a78045c959ea36763a5e85d4cfbb679b3a3c7abcda9189aa970a231bbd51c"
+        },
+        "cell62_extended_run_plan.csv": {
+            "Relative_Path": "tables/cell62_extended_run_plan.csv",
+            "Rows": 20,
+            "SHA256": "161d51e0034b03c6933dbb4433329f4df7cc00262f27c26fd73182f528310042"
+        },
+        "cell62_initialization_compatibility.csv": {
+            "Relative_Path": "audit/cell62_initialization_compatibility.csv",
+            "Rows": 8,
+            "SHA256": "9b89214341c214751dcf7255b19b39a17b2b18315299848c2f70dc4de249d373"
+        },
+        "cell62_run_environment_provenance.csv": {
+            "Relative_Path": "audit/cell62_run_environment_provenance.csv",
+            "Rows": 20,
+            "SHA256": "c342d7c7418a9678e27b89ce861cbfa2d0370f28c3b3b2a0a392748546757883"
+        }
+    },
+    "Proposed_Additional_GPU_Environment_SHA256": "8ad969c6d957ad247f27e79a9824fa95fb510168bf1c3fabd43b26466d7fac04",
+    "Proposed_Total_Runs": 20,
+    "Stage": "IV",
+    "Status": "Preparation computed; persistent transfer and separate authorization pending",
+    "Test_Driven_Configuration_Selection": false,
+    "Test_Evaluation_Performed": false,
+    "Training_Invocation_Blocked": true
+}

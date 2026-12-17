@@ -1,0 +1,22 @@
+{
+    "Dataset": "Original NSE-20",
+    "Volatility_Window": 20,
+    "Information_Cutoff": "t",
+    "Return_Basis": "Adjusted-close log return",
+    "DDOF": 1,
+    "Threshold_Fit_Split": "Train",
+    "Fit_Population": "Final eligible training sequences",
+    "Fit_Observations": 34000,
+    "Lower_Quantile": 0.3333333333333333,
+    "Upper_Quantile": 0.6666666666666666,
+    "Quantile_Method": "linear",
+    "Lower_Threshold": 0.012991189901328871,
+    "Upper_Threshold": 0.017608124389740916,
+    "Low_Rule": "Volatility <= lower",
+    "Medium_Rule": "lower < Volatility <= upper",
+    "High_Rule": "Volatility > upper",
+    "Validation_Used_For_Fitting": false,
+    "Test_Used_For_Fitting": false,
+    "Historical_Thresholds_Reused": false,
+    "Corrected_Raw_SHA256": "3883742b7e3989bc2ec65229b562740baf2a77af0d63556a9414122b6e4fda90"
+}
